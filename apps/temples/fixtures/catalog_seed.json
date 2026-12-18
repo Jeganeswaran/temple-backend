@@ -1,0 +1,2214 @@
+{
+  "deities": {
+    "Shiva": {
+      "icon": "🔱",
+      "label": {
+        "en": "Shiva",
+        "hi": "शिव",
+        "te": "శివుడు",
+        "ta": "சிவன்"
+      }
+    },
+    "Vishnu": {
+      "icon": "🐚",
+      "label": {
+        "en": "Vishnu",
+        "hi": "विष्णु",
+        "te": "విష్ణువు",
+        "ta": "விஷ்ணு"
+      }
+    },
+    "Devi": {
+      "icon": "🌺",
+      "label": {
+        "en": "Devi",
+        "hi": "देवी",
+        "te": "దేవి",
+        "ta": "தேவி"
+      }
+    },
+    "Ganesha": {
+      "icon": "🐘",
+      "label": {
+        "en": "Ganesha",
+        "hi": "गणेश",
+        "te": "వినాయకుడు",
+        "ta": "விநாயகர்"
+      }
+    },
+    "Murugan": {
+      "icon": "🦚",
+      "label": {
+        "en": "Murugan",
+        "hi": "मुरुगन",
+        "te": "సుబ్రహ్మణ్యస్వామి",
+        "ta": "முருகன்"
+      }
+    },
+    "Hanuman": {
+      "icon": "🚩",
+      "label": {
+        "en": "Hanuman",
+        "hi": "हनुमान",
+        "te": "ఆంజనేయుడు",
+        "ta": "அனுமன்"
+      }
+    },
+    "Surya": {
+      "icon": "☀️",
+      "label": {
+        "en": "Surya",
+        "hi": "सूर्य देव",
+        "te": "సూర్యుడు",
+        "ta": "சூரியன்"
+      }
+    },
+    "Ayyappa": {
+      "icon": "⛰️",
+      "label": {
+        "en": "Ayyappa",
+        "hi": "अय्यप्पा",
+        "te": "అయ్యప్ప",
+        "ta": "ஐயப்பன்"
+      }
+    }
+  },
+  "regions": {
+    "south": {
+      "label": {
+        "en": "South India",
+        "hi": "दक्षिण भारत",
+        "te": "దక్షిణ భారతదేశం",
+        "ta": "தென்னிந்தியா"
+      },
+      "representativeTempleId": "meenakshi"
+    },
+    "north": {
+      "label": {
+        "en": "North India",
+        "hi": "उत्तर भारत",
+        "te": "ఉత్తర భారతదేశం",
+        "ta": "வட இந்தியா"
+      },
+      "representativeTempleId": "kashi"
+    },
+    "east": {
+      "label": {
+        "en": "East India",
+        "hi": "पूर्वी भारत",
+        "te": "తూర్పు భారతదేశం",
+        "ta": "கிழக்கு இந்தியா"
+      },
+      "representativeTempleId": "jagannath"
+    },
+    "west": {
+      "label": {
+        "en": "West India",
+        "hi": "पश्चिमी भारत",
+        "te": "పశ్చిమ భారతదేశం",
+        "ta": "மேற்கு இந்தியா"
+      },
+      "representativeTempleId": "somnath"
+    }
+  },
+  "architecture_styles": {
+    "dravidian": {
+      "en": "Dravidian",
+      "hi": "द्रविड़",
+      "te": "ద్రావిడ",
+      "ta": "திராவிடம்"
+    },
+    "nagara": {
+      "en": "Nagara",
+      "hi": "नागर",
+      "te": "నాగర",
+      "ta": "நாகரம்"
+    },
+    "kalinga": {
+      "en": "Kalinga",
+      "hi": "कलिंग",
+      "te": "కళింగ",
+      "ta": "கலிங்கம்"
+    },
+    "maru": {
+      "en": "Māru-Gurjara (Chaulukya)",
+      "hi": "मारु-गुर्जर (चालुक्य)",
+      "te": "మారు-గుర్జర (చాళుక్య)",
+      "ta": "மாரு-குர்ஜரம் (சாளுக்கியம்)"
+    },
+    "modern": {
+      "en": "Modern",
+      "hi": "आधुनिक",
+      "te": "ఆధునిక",
+      "ta": "நவீனம்"
+    },
+    "cave": {
+      "en": "Natural cave shrine",
+      "hi": "प्राकृतिक गुफा मंदिर",
+      "te": "సహజ గుహాలయం",
+      "ta": "இயற்கைக் குகைக் கோயில்"
+    }
+  },
+  "temples": [
+    {
+      "id": "tirupati",
+      "deity": "Vishnu",
+      "region": "south",
+      "coordinates": {
+        "lat": 13.6833,
+        "lng": 79.3472
+      },
+      "wikiTitles": [
+        "Venkateswara_Temple,_Tirumala"
+      ],
+      "era": {
+        "kind": "dated",
+        "year": 300,
+        "circa": true
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        9,
+        2
+      ],
+      "airport": "Tirupati (TIR) · 40 km",
+      "railway": "Tirupati (TPTY) · 22 km",
+      "dressCode": "strict",
+      "website": "https://www.tirumala.org",
+      "tint": [
+        "#F9C46B",
+        "#D9631E"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "03:00",
+          "24:00"
+        ],
+        [
+          "00:00",
+          "01:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "suprabhatam",
+          "time": "03:00"
+        },
+        {
+          "event": "darshan",
+          "time": "03:30 – 00:30"
+        },
+        {
+          "event": "close",
+          "time": "01:00"
+        }
+      ],
+      "tag": {
+        "en": "Tirupati",
+        "hi": "तिरुपति",
+        "te": "తిరుపతి",
+        "ta": "திருப்பதி"
+      },
+      "name": {
+        "en": "Sri Venkateswara Temple",
+        "hi": "श्री वेंकटेश्वर मंदिर",
+        "te": "శ్రీ వేంకటేశ్వర స్వామి ఆలయం",
+        "ta": "திருமலை வெங்கடேஸ்வரர் கோயில்"
+      },
+      "location": {
+        "en": "Tirumala, Andhra Pradesh",
+        "hi": "तिरुमला, आंध्र प्रदेश",
+        "te": "తిరుమల, ఆంధ్రప్రదేశ్",
+        "ta": "திருமலை, ஆந்திரப் பிரதேசம்"
+      },
+      "description": {
+        "en": "The most visited temple in the world, perched on the seven hills of Tirumala.",
+        "hi": "सात पहाड़ियों पर स्थित, विश्व का सर्वाधिक दर्शनार्थियों वाला मंदिर।",
+        "te": "ఏడు కొండలపై వెలసిన, ప్రపంచంలో అత్యధిక భక్తులు దర్శించే ఆలయం.",
+        "ta": "ஏழுமலையின் மீது அமைந்த, உலகிலேயே அதிக பக்தர்கள் வருகை தரும் கோயில்."
+      },
+      "history": {
+        "en": "Dedicated to Lord Venkateswara, a form of Vishnu, the shrine stands on Venkatadri, one of the seven peaks of the Seshachalam hills. Pallava, Chola and Vijayanagara rulers endowed it richly — inscriptions record the gifts of Krishnadevaraya. Devotees traditionally offer their hair as a vow, and the famous Tirupati laddu is its prasadam.",
+        "hi": "भगवान विष्णु के स्वरूप श्री वेंकटेश्वर को समर्पित यह मंदिर शेषाचलम पर्वतमाला की सात चोटियों में से एक, वेंकटाद्रि पर स्थित है। पल्लव, चोल और विजयनगर शासकों ने इसे भरपूर दान दिए — शिलालेखों में कृष्णदेवराय के उपहार दर्ज हैं। भक्त मन्नत के रूप में केश अर्पित करते हैं, और प्रसिद्ध तिरुपति लड्डू यहाँ का प्रसाद है।",
+        "te": "విష్ణువు స్వరూపమైన శ్రీ వేంకటేశ్వర స్వామికి అంకితమైన ఈ ఆలయం శేషాచల పర్వతాల ఏడు శిఖరాలలో ఒకటైన వేంకటాద్రిపై ఉంది. పల్లవ, చోళ, విజయనగర రాజులు ఈ ఆలయానికి విశేషంగా దానాలు చేశారు — శ్రీకృష్ణదేవరాయల కానుకలను శాసనాలు నమోదు చేశాయి. భక్తులు మొక్కుగా తలనీలాలు సమర్పిస్తారు; తిరుపతి లడ్డూ ఇక్కడి ప్రసిద్ధ ప్రసాదం.",
+        "ta": "விஷ்ணுவின் வடிவமான ஸ்ரீ வெங்கடேஸ்வரருக்கு அர்ப்பணிக்கப்பட்ட இக்கோயில், சேஷாசல மலைத்தொடரின் ஏழு சிகரங்களில் ஒன்றான வேங்கடாத்ரியில் அமைந்துள்ளது. பல்லவர், சோழர், விஜயநகர மன்னர்கள் இக்கோயிலுக்கு பெரும் கொடைகள் அளித்தனர் — கிருஷ்ணதேவராயரின் காணிக்கைகளை கல்வெட்டுகள் பதிவு செய்துள்ளன. பக்தர்கள் நேர்த்திக்கடனாக முடி காணிக்கை செலுத்துவர்; திருப்பதி லட்டு இங்கு புகழ்பெற்ற பிரசாதம்."
+      },
+      "festivals": {
+        "en": [
+          "Brahmotsavam",
+          "Vaikuntha Ekadashi"
+        ],
+        "hi": [
+          "ब्रह्मोत्सव",
+          "वैकुंठ एकादशी"
+        ],
+        "te": [
+          "బ్రహ్మోత్సవాలు",
+          "వైకుంఠ ఏకాదశి"
+        ],
+        "ta": [
+          "பிரம்மோற்சவம்",
+          "வைகுண்ட ஏகாதசி"
+        ]
+      }
+    },
+    {
+      "id": "meenakshi",
+      "deity": "Devi",
+      "region": "south",
+      "coordinates": {
+        "lat": 9.9195,
+        "lng": 78.1193
+      },
+      "wikiTitles": [
+        "Meenakshi_Temple"
+      ],
+      "era": {
+        "kind": "dated",
+        "year": 1600,
+        "circa": true
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Madurai (IXM) · 12 km",
+      "railway": "Madurai Jn (MDU) · 1.5 km",
+      "dressCode": "strict",
+      "website": "https://maduraimeenakshi.hrce.tn.gov.in",
+      "tint": [
+        "#F48FB1",
+        "#8E1E4A"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "05:00",
+          "12:30"
+        ],
+        [
+          "16:00",
+          "22:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "open",
+          "time": "05:00"
+        },
+        {
+          "event": "morningDarshan",
+          "time": "05:00 – 12:30"
+        },
+        {
+          "event": "break",
+          "time": "12:30 – 16:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "16:00 – 21:30"
+        },
+        {
+          "event": "shayan",
+          "time": "21:30"
+        },
+        {
+          "event": "close",
+          "time": "22:00"
+        }
+      ],
+      "tag": {
+        "en": "Madurai",
+        "hi": "मदुरै",
+        "te": "మదురై",
+        "ta": "மதுரை"
+      },
+      "name": {
+        "en": "Meenakshi Amman Temple",
+        "hi": "मीनाक्षी अम्मन मंदिर",
+        "te": "మీనాక్షి అమ్మన్ ఆలయం",
+        "ta": "மீனாட்சி அம்மன் கோயில்"
+      },
+      "location": {
+        "en": "Madurai, Tamil Nadu",
+        "hi": "मदुरै, तमिलनाडु",
+        "te": "మదురై, తమిళనాడు",
+        "ta": "மதுரை, தமிழ்நாடு"
+      },
+      "description": {
+        "en": "A Dravidian masterpiece with 14 towering gopurams covered in thousands of colourful sculptures.",
+        "hi": "हज़ारों रंगीन मूर्तियों से सजे 14 ऊँचे गोपुरम वाला द्रविड़ स्थापत्य का अद्भुत नमूना।",
+        "te": "వేలాది రంగురంగుల శిల్పాలతో అలంకరించిన 14 గోపురాలు కలిగిన ద్రావిడ శిల్పకళా అద్భుతం.",
+        "ta": "ஆயிரக்கணக்கான வண்ணச் சிற்பங்களுடன் 14 உயர்ந்த கோபுரங்களைக் கொண்ட திராவிடக் கலைப் பொக்கிஷம்."
+      },
+      "history": {
+        "en": "The temple honours Goddess Meenakshi, a form of Parvati, and her consort Sundareswarar (Shiva). Though the shrine is praised in ancient Tamil literature, most of today's complex was rebuilt by the Nayak rulers in the 16th–17th centuries. Its southern gopuram rises about 52 m, and the annual Chithirai festival re-enacts the divine wedding.",
+        "hi": "यह मंदिर पार्वती के स्वरूप देवी मीनाक्षी और उनके पति सुंदरेश्वर (शिव) को समर्पित है। प्राचीन तमिल साहित्य में इसकी महिमा मिलती है, परंतु वर्तमान परिसर का अधिकांश भाग 16वीं–17वीं शताब्दी में नायक शासकों ने पुनर्निर्मित कराया। दक्षिणी गोपुरम लगभग 52 मीटर ऊँचा है, और वार्षिक चित्तिरै उत्सव में दिव्य विवाह का भव्य आयोजन होता है।",
+        "te": "పార్వతీ స్వరూపమైన మీనాక్షి అమ్మవారికి మరియు ఆమె భర్త సుందరేశ్వరుడికి (శివుడు) ఈ ఆలయం అంకితం. ప్రాచీన తమిళ సాహిత్యంలో ఈ క్షేత్ర ప్రస్తావన ఉన్నప్పటికీ, నేటి ఆలయ సముదాయంలో అధిక భాగాన్ని 16–17 శతాబ్దాలలో నాయక రాజులు పునర్నిర్మించారు. దక్షిణ గోపురం సుమారు 52 మీటర్ల ఎత్తు; ఏటా జరిగే చిత్తిరై ఉత్సవంలో దివ్య కల్యాణాన్ని వైభవంగా నిర్వహిస్తారు.",
+        "ta": "பார்வதியின் வடிவமான மீனாட்சி அம்மனுக்கும் அவரது துணைவர் சுந்தரேஸ்வரருக்கும் (சிவன்) இக்கோயில் அர்ப்பணிக்கப்பட்டது. பண்டைய தமிழ் இலக்கியங்களில் போற்றப்பட்டாலும், இன்றைய கோயில் வளாகத்தின் பெரும்பகுதி 16–17ஆம் நூற்றாண்டுகளில் நாயக்க மன்னர்களால் மீண்டும் கட்டப்பட்டது. தெற்கு கோபுரம் சுமார் 52 மீட்டர் உயரம்; ஆண்டுதோறும் நடைபெறும் சித்திரைத் திருவிழாவில் திருக்கல்யாணம் கொண்டாடப்படுகிறது."
+      },
+      "festivals": {
+        "en": [
+          "Chithirai Thiruvizha",
+          "Navaratri"
+        ],
+        "hi": [
+          "चित्तिरै उत्सव",
+          "नवरात्रि"
+        ],
+        "te": [
+          "చిత్తిరై ఉత్సవం",
+          "నవరాత్రి"
+        ],
+        "ta": [
+          "சித்திரைத் திருவிழா",
+          "நவராத்திரி"
+        ]
+      }
+    },
+    {
+      "id": "kashi",
+      "deity": "Shiva",
+      "region": "north",
+      "coordinates": {
+        "lat": 25.3109,
+        "lng": 83.0107
+      },
+      "wikiTitles": [
+        "Kashi_Vishwanath_Temple"
+      ],
+      "era": {
+        "kind": "dated",
+        "year": 1780,
+        "circa": false
+      },
+      "architecture": "nagara",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Varanasi (VNS) · 25 km",
+      "railway": "Varanasi Jn (BSB) · 5 km",
+      "dressCode": "modest",
+      "website": "https://shrikashivishwanath.org",
+      "tint": [
+        "#FFD58A",
+        "#B5402A"
+      ],
+      "silhouette": 1,
+      "openHours": [
+        [
+          "03:00",
+          "23:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "mangala",
+          "time": "03:00 – 04:00"
+        },
+        {
+          "event": "darshan",
+          "time": "04:00 – 23:00"
+        },
+        {
+          "event": "eveningAarti",
+          "time": "19:00 – 20:15"
+        },
+        {
+          "event": "shayan",
+          "time": "22:30"
+        },
+        {
+          "event": "close",
+          "time": "23:00"
+        }
+      ],
+      "tag": {
+        "en": "Kashi",
+        "hi": "काशी",
+        "te": "కాశీ",
+        "ta": "காசி"
+      },
+      "name": {
+        "en": "Kashi Vishwanath Temple",
+        "hi": "काशी विश्वनाथ मंदिर",
+        "te": "కాశీ విశ్వనాథ ఆలయం",
+        "ta": "காசி விஸ்வநாதர் கோயில்"
+      },
+      "location": {
+        "en": "Varanasi, Uttar Pradesh",
+        "hi": "वाराणसी, उत्तर प्रदेश",
+        "te": "వారణాసి, ఉత్తరప్రదేశ్",
+        "ta": "வாரணாசி, உத்தரப் பிரதேசம்"
+      },
+      "description": {
+        "en": "One of the twelve Jyotirlingas, beside the holy Ganga in the eternal city of Kashi.",
+        "hi": "बारह ज्योतिर्लिंगों में से एक, पवित्र गंगा के तट पर शाश्वत नगरी काशी में स्थित।",
+        "te": "పన్నెండు జ్యోతిర్లింగాలలో ఒకటి — పవిత్ర గంగానది ఒడ్డున, శాశ్వత నగరి కాశీలో.",
+        "ta": "பன்னிரு ஜோதிர்லிங்கங்களில் ஒன்று — புனித கங்கைக் கரையில், நித்திய நகரமான காசியில்."
+      },
+      "history": {
+        "en": "Kashi Vishwanath, 'Lord of the Universe', is among the most sacred shrines of Shiva. The temple was destroyed and rebuilt several times; the present structure was built in 1780 by Maharani Ahilyabai Holkar of Indore, and Maharaja Ranjit Singh later donated gold to plate its spire. The Kashi Vishwanath Corridor, opened in 2021, now links the temple directly to the Ganga ghats.",
+        "hi": "काशी विश्वनाथ, अर्थात् 'ब्रह्मांड के स्वामी', भगवान शिव के सबसे पवित्र धामों में से एक है। मंदिर कई बार ध्वस्त हुआ और पुनः बना; वर्तमान मंदिर 1780 में इंदौर की महारानी अहिल्याबाई होल्कर ने बनवाया, और बाद में महाराजा रणजीत सिंह ने इसके शिखर को स्वर्ण-मंडित करने हेतु सोना दान किया। 2021 में खुला काशी विश्वनाथ कॉरिडोर अब मंदिर को सीधे गंगा घाटों से जोड़ता है।",
+        "te": "'విశ్వానికి అధిపతి' అయిన కాశీ విశ్వనాథుడు శివుని అత్యంత పవిత్ర క్షేత్రాలలో ఒకటి. ఈ ఆలయం అనేకసార్లు ధ్వంసమై తిరిగి నిర్మించబడింది; ప్రస్తుత ఆలయాన్ని 1780లో ఇండోర్ మహారాణి అహల్యాబాయి హోల్కర్ నిర్మించారు, తరువాత మహారాజా రంజిత్ సింగ్ శిఖరానికి బంగారు తాపడం కోసం స్వర్ణాన్ని సమర్పించారు. 2021లో ప్రారంభమైన కాశీ విశ్వనాథ్ కారిడార్ ఆలయాన్ని నేరుగా గంగా ఘాట్లతో కలుపుతుంది.",
+        "ta": "'பிரபஞ்சத்தின் இறைவன்' எனப் பொருள்படும் காசி விஸ்வநாதர், சிவனின் மிகப் புனிதமான தலங்களில் ஒன்று. இக்கோயில் பலமுறை அழிக்கப்பட்டு மீண்டும் கட்டப்பட்டது; தற்போதைய கோயிலை 1780இல் இந்தூர் மகாராணி அகல்யாபாய் ஹோல்கர் கட்டினார், பின்னர் மகாராஜா ரஞ்சித் சிங் கோபுரத்திற்குத் தங்கம் வேய நன்கொடை அளித்தார். 2021இல் திறக்கப்பட்ட காசி விஸ்வநாதர் வழித்தடம் கோயிலை நேரடியாக கங்கைப் படித்துறைகளுடன் இணைக்கிறது."
+      },
+      "festivals": {
+        "en": [
+          "Maha Shivaratri",
+          "Dev Deepawali"
+        ],
+        "hi": [
+          "महाशिवरात्रि",
+          "देव दीपावली"
+        ],
+        "te": [
+          "మహా శివరాత్రి",
+          "దేవ దీపావళి"
+        ],
+        "ta": [
+          "மகா சிவராத்திரி",
+          "தேவ தீபாவளி"
+        ]
+      }
+    },
+    {
+      "id": "jagannath",
+      "deity": "Vishnu",
+      "region": "east",
+      "coordinates": {
+        "lat": 19.8048,
+        "lng": 85.818
+      },
+      "wikiTitles": [
+        "Jagannath_Temple,_Puri"
+      ],
+      "era": {
+        "kind": "dated",
+        "year": 1150,
+        "circa": true
+      },
+      "architecture": "kalinga",
+      "bestMonths": [
+        10,
+        2
+      ],
+      "airport": "Bhubaneswar (BBI) · 60 km",
+      "railway": "Puri (PURI) · 3 km",
+      "dressCode": "modest",
+      "website": "https://www.shreejagannatha.in",
+      "tint": [
+        "#90CAF9",
+        "#1A3E72"
+      ],
+      "silhouette": 1,
+      "openHours": [
+        [
+          "05:00",
+          "23:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "open",
+          "time": "05:00"
+        },
+        {
+          "event": "mangala",
+          "time": "06:00"
+        },
+        {
+          "event": "darshan",
+          "time": "06:00 – 22:00"
+        },
+        {
+          "event": "close",
+          "time": "23:00"
+        }
+      ],
+      "tag": {
+        "en": "Puri",
+        "hi": "पुरी",
+        "te": "పూరీ",
+        "ta": "பூரி"
+      },
+      "name": {
+        "en": "Shree Jagannath Temple",
+        "hi": "श्री जगन्नाथ मंदिर",
+        "te": "శ్రీ జగన్నాథ ఆలయం",
+        "ta": "ஸ்ரீ ஜகந்நாதர் கோயில்"
+      },
+      "location": {
+        "en": "Puri, Odisha",
+        "hi": "पुरी, ओडिशा",
+        "te": "పూరీ, ఒడిశా",
+        "ta": "பூரி, ஒடிசா"
+      },
+      "description": {
+        "en": "Home of the grand annual Rath Yatra and one of the four sacred Char Dham.",
+        "hi": "भव्य वार्षिक रथ यात्रा का धाम और चार पवित्र धामों में से एक।",
+        "te": "వైభవమైన వార్షిక రథయాత్రకు నిలయం, పవిత్ర చార్ ధామ్‌లలో ఒకటి.",
+        "ta": "பிரம்மாண்டமான ஆண்டு ரத யாத்திரையின் தலம்; புனித சார் தாம்களில் ஒன்று."
+      },
+      "history": {
+        "en": "Lord Jagannath, worshipped with his siblings Balabhadra and Subhadra, is a form of Vishnu–Krishna whose wooden idols are ceremonially renewed in the Nabakalebara ritual. The present temple was begun in the 12th century by King Anantavarman Chodaganga Deva of the Eastern Ganga dynasty, in the Kalinga style. Its kitchen, among the largest in the world, prepares Mahaprasad for thousands of devotees every day.",
+        "hi": "भाई बलभद्र और बहन सुभद्रा के साथ पूजित भगवान जगन्नाथ विष्णु–कृष्ण के स्वरूप हैं, जिनकी काष्ठ प्रतिमाएँ नवकलेवर अनुष्ठान में विधिपूर्वक बदली जाती हैं। वर्तमान मंदिर का निर्माण 12वीं शताब्दी में पूर्वी गंग वंश के राजा अनंतवर्मन चोडगंग देव ने कलिंग शैली में आरंभ कराया। इसकी रसोई विश्व की सबसे बड़ी रसोइयों में से है, जहाँ प्रतिदिन हज़ारों भक्तों के लिए महाप्रसाद बनता है।",
+        "te": "సోదరుడు బలభద్రుడు, సోదరి సుభద్రతో కలిసి పూజలందుకునే జగన్నాథుడు విష్ణు–కృష్ణ స్వరూపం; ఆయన దారు విగ్రహాలను నవకలేవర ఉత్సవంలో శాస్త్రోక్తంగా మారుస్తారు. ప్రస్తుత ఆలయ నిర్మాణాన్ని 12వ శతాబ్దంలో తూర్పు గాంగ వంశానికి చెందిన అనంతవర్మ చోడగంగదేవుడు కళింగ శైలిలో ప్రారంభించాడు. ప్రపంచంలోని అతిపెద్ద వంటశాలలలో ఒకటైన ఇక్కడి వంటశాలలో ప్రతిరోజూ వేలాది భక్తులకు మహాప్రసాదం తయారవుతుంది.",
+        "ta": "சகோதரர் பலபத்திரர், சகோதரி சுபத்திரையுடன் வழிபடப்படும் ஜகந்நாதர் விஷ்ணு–கிருஷ்ணரின் வடிவம்; அவரது மரச் சிலைகள் நவகலேவர சடங்கில் முறைப்படி புதுப்பிக்கப்படுகின்றன. தற்போதைய கோயிலை 12ஆம் நூற்றாண்டில் கிழக்கு கங்க வம்சத்தைச் சேர்ந்த அனந்தவர்மன் சோடகங்க தேவன் கலிங்கப் பாணியில் கட்டத் தொடங்கினார். உலகின் மிகப்பெரிய சமையலறைகளில் ஒன்றான இங்கு தினமும் ஆயிரக்கணக்கான பக்தர்களுக்கு மகாபிரசாதம் தயாராகிறது."
+      },
+      "festivals": {
+        "en": [
+          "Rath Yatra",
+          "Snana Purnima"
+        ],
+        "hi": [
+          "रथ यात्रा",
+          "स्नान पूर्णिमा"
+        ],
+        "te": [
+          "రథయాత్ర",
+          "స్నాన పూర్ణిమ"
+        ],
+        "ta": [
+          "ரத யாத்திரை",
+          "ஸ்நான பூர்ணிமா"
+        ]
+      }
+    },
+    {
+      "id": "somnath",
+      "deity": "Shiva",
+      "region": "west",
+      "coordinates": {
+        "lat": 20.888,
+        "lng": 70.4013
+      },
+      "wikiTitles": [
+        "Somnath_temple"
+      ],
+      "era": {
+        "kind": "dated",
+        "year": 1951,
+        "circa": false
+      },
+      "architecture": "maru",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Diu (DIU) · 85 km",
+      "railway": "Veraval (VRL) · 7 km",
+      "dressCode": "modest",
+      "website": "https://somnath.org",
+      "tint": [
+        "#80DEEA",
+        "#0D5C63"
+      ],
+      "silhouette": 1,
+      "openHours": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "open",
+          "time": "06:00"
+        },
+        {
+          "event": "aarti",
+          "time": "07:00 · 12:00"
+        },
+        {
+          "event": "eveningAarti",
+          "time": "19:00"
+        },
+        {
+          "event": "close",
+          "time": "22:00"
+        }
+      ],
+      "tag": {
+        "en": "Somnath",
+        "hi": "सोमनाथ",
+        "te": "సోమనాథ్",
+        "ta": "சோமநாதம்"
+      },
+      "name": {
+        "en": "Somnath Temple",
+        "hi": "सोमनाथ मंदिर",
+        "te": "సోమనాథ ఆలయం",
+        "ta": "சோமநாதர் கோயில்"
+      },
+      "location": {
+        "en": "Prabhas Patan, Gujarat",
+        "hi": "प्रभास पाटन, गुजरात",
+        "te": "ప్రభాస్ పటాన్, గుజరాత్",
+        "ta": "பிரபாஸ் பட்டன், குஜராத்"
+      },
+      "description": {
+        "en": "Revered as the first of the twelve Jyotirlingas, standing on the shore of the Arabian Sea.",
+        "hi": "बारह ज्योतिर्लिंगों में प्रथम माना जाने वाला, अरब सागर के तट पर स्थित मंदिर।",
+        "te": "పన్నెండు జ్యోతిర్లింగాలలో మొదటిదిగా పూజించబడే, అరేబియా సముద్ర తీరంలోని ఆలయం.",
+        "ta": "பன்னிரு ஜோதிர்லிங்கங்களில் முதலாவதாகப் போற்றப்படும், அரபிக் கடற்கரையில் அமைந்த கோயில்."
+      },
+      "history": {
+        "en": "Somnath, the 'Lord of the Moon', has a history of repeated destruction and rebuilding, including the raid by Mahmud of Ghazni in 1026. After Independence, Sardar Vallabhbhai Patel led its reconstruction, and the new temple in the Māru-Gurjara (Chaulukya) style was inaugurated in 1951. The Baan Stambh on its sea wall marks that there is no land in a straight line between here and Antarctica.",
+        "hi": "'चंद्रमा के स्वामी' सोमनाथ का इतिहास बार-बार ध्वंस और पुनर्निर्माण का रहा है, जिसमें 1026 में महमूद ग़ज़नवी का आक्रमण भी शामिल है। स्वतंत्रता के बाद सरदार वल्लभभाई पटेल के नेतृत्व में इसका पुनर्निर्माण हुआ और मारु-गुर्जर (चालुक्य) शैली का नया मंदिर 1951 में प्रतिष्ठित हुआ। समुद्र-तट की दीवार पर स्थित बाण स्तंभ दर्शाता है कि यहाँ से अंटार्कटिका तक सीधी रेखा में कोई भूमि नहीं है।",
+        "te": "'చంద్రునికి అధిపతి' అయిన సోమనాథ ఆలయం పదేపదే ధ్వంసమై పునర్నిర్మితమైంది — 1026లో మహమ్మద్ గజనీ దాడి కూడా అందులో ఒకటి. స్వాతంత్ర్యానంతరం సర్దార్ వల్లభ్‌భాయ్ పటేల్ నాయకత్వంలో పునర్నిర్మాణం జరిగి, మారు-గుర్జర (చాళుక్య) శైలిలోని కొత్త ఆలయం 1951లో ప్రతిష్ఠించబడింది. సముద్ర గోడపై ఉన్న బాణ స్తంభం ఇక్కడి నుంచి అంటార్కిటికా వరకు సరళ రేఖలో భూమి లేదని సూచిస్తుంది.",
+        "ta": "'சந்திரனின் இறைவன்' சோமநாதர் கோயில் பலமுறை அழிக்கப்பட்டு மீண்டும் கட்டப்பட்டது — 1026இல் கஜினி முகமதுவின் படையெடுப்பும் அவற்றில் ஒன்று. சுதந்திரத்திற்குப் பின் சர்தார் வல்லபாய் படேலின் முயற்சியால் மீண்டும் கட்டப்பட்டு, மாரு-குர்ஜர (சாளுக்கிய) பாணியிலான புதிய கோயில் 1951இல் திறக்கப்பட்டது. கடல் சுவரில் உள்ள பாண ஸ்தம்பம், இங்கிருந்து அண்டார்டிகா வரை நேர்கோட்டில் நிலம் இல்லை என்பதைக் குறிக்கிறது."
+      },
+      "festivals": {
+        "en": [
+          "Maha Shivaratri",
+          "Kartik Purnima"
+        ],
+        "hi": [
+          "महाशिवरात्रि",
+          "कार्तिक पूर्णिमा"
+        ],
+        "te": [
+          "మహా శివరాత్రి",
+          "కార్తీక పౌర్ణమి"
+        ],
+        "ta": [
+          "மகா சிவராத்திரி",
+          "கார்த்திகை பௌர்ணமி"
+        ]
+      }
+    },
+    {
+      "id": "siddhivinayak",
+      "deity": "Ganesha",
+      "region": "west",
+      "coordinates": {
+        "lat": 19.0169,
+        "lng": 72.8302
+      },
+      "wikiTitles": [
+        "Siddhivinayak_Temple,_Mumbai",
+        "Shree_Siddhivinayak_Temple",
+        "Siddhivinayak_Temple"
+      ],
+      "era": {
+        "kind": "dated",
+        "year": 1801,
+        "circa": false
+      },
+      "architecture": "modern",
+      "bestMonths": [
+        11,
+        2
+      ],
+      "airport": "Mumbai (BOM) · 12 km",
+      "railway": "Dadar (DR) · 2 km",
+      "dressCode": "modest",
+      "website": "https://www.siddhivinayak.org",
+      "tint": [
+        "#FFAB91",
+        "#BF360C"
+      ],
+      "silhouette": 2,
+      "openHours": [
+        [
+          "05:30",
+          "22:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "open",
+          "time": "05:30"
+        },
+        {
+          "event": "darshan",
+          "time": "06:00 – 21:30"
+        },
+        {
+          "event": "eveningAarti",
+          "time": "19:30"
+        },
+        {
+          "event": "close",
+          "time": "22:00"
+        }
+      ],
+      "name": {
+        "en": "Shree Siddhivinayak Temple",
+        "hi": "श्री सिद्धिविनायक मंदिर",
+        "te": "శ్రీ సిద్ధివినాయక ఆలయం",
+        "ta": "ஸ்ரீ சித்திவிநாயகர் கோயில்"
+      },
+      "location": {
+        "en": "Prabhadevi, Mumbai, Maharashtra",
+        "hi": "प्रभादेवी, मुंबई, महाराष्ट्र",
+        "te": "ప్రభాదేవి, ముంబై, మహారాష్ట్ర",
+        "ta": "பிரபாதேவி, மும்பை, மகாராஷ்டிரா"
+      },
+      "description": {
+        "en": "Mumbai's beloved shrine of Lord Ganesha, famed for fulfilling devotees' wishes.",
+        "hi": "मुंबई का प्रिय गणेश मंदिर, भक्तों की मनोकामनाएँ पूर्ण करने के लिए प्रसिद्ध।",
+        "te": "భక్తుల కోరికలు తీర్చే గణనాథుడిగా ప్రసిద్ధి చెందిన ముంబైలోని వినాయక ఆలయం.",
+        "ta": "பக்தர்களின் வேண்டுதல்களை நிறைவேற்றுவதாகப் புகழ்பெற்ற மும்பையின் அன்புக்குரிய விநாயகர் கோயில்."
+      },
+      "history": {
+        "en": "The temple was built in 1801 by contractor Laxman Vithu Patil, funded by Deubai Patil, a childless woman who prayed that Ganesha would grant children to other childless women. The black-stone idol, about 75 cm tall, has its trunk turned to the right and is flanked by Riddhi and Siddhi. Rebuilt in the 1990s as a multi-storey shrine with a gold-plated dome, it draws vast crowds every Tuesday.",
+        "hi": "यह मंदिर 1801 में ठेकेदार लक्ष्मण विठु पाटिल ने बनवाया, जिसका व्यय देउबाई पाटिल ने उठाया — एक निःसंतान महिला, जिन्होंने प्रार्थना की कि गणेश अन्य निःसंतान स्त्रियों को संतान दें। लगभग 75 सेमी ऊँची काले पत्थर की प्रतिमा की सूँड दाहिनी ओर मुड़ी है और दोनों ओर रिद्धि-सिद्धि विराजमान हैं। 1990 के दशक में स्वर्ण-मंडित गुंबद वाले बहुमंज़िला मंदिर के रूप में पुनर्निर्मित यह मंदिर हर मंगलवार विशाल भीड़ आकर्षित करता है।",
+        "te": "ఈ ఆలయాన్ని 1801లో కాంట్రాక్టర్ లక్ష్మణ్ విఠు పాటిల్ నిర్మించారు; సంతానం లేని దేఉబాయి పాటిల్ దీనికి నిధులు సమకూర్చి, ఇతర సంతానహీన స్త్రీలకు గణపతి సంతానం ప్రసాదించాలని ప్రార్థించారు. సుమారు 75 సెం.మీ. ఎత్తైన నల్లరాతి విగ్రహం తొండం కుడివైపుకు తిరిగి ఉంటుంది; ఇరువైపులా రిద్ధి, సిద్ధి కొలువై ఉంటారు. 1990లలో బంగారు పూత గుమ్మటంతో బహుళ అంతస్తుల ఆలయంగా పునర్నిర్మితమైన ఈ క్షేత్రానికి ప్రతి మంగళవారం భారీగా భక్తులు తరలివస్తారు.",
+        "ta": "இக்கோயில் 1801இல் ஒப்பந்ததாரர் லட்சுமண் விட்டு பாட்டீலால் கட்டப்பட்டது; குழந்தையில்லாத தேவுபாய் பாட்டீல் இதற்கு நிதியளித்து, பிற குழந்தையில்லாப் பெண்களுக்கு விநாயகர் மகப்பேறு அருள வேண்டும் என வேண்டினார். சுமார் 75 செ.மீ. உயரமுள்ள கருங்கல் சிலையின் தும்பிக்கை வலப்புறம் திரும்பியுள்ளது; இருபுறமும் ரித்தி, சித்தி உள்ளனர். 1990களில் தங்கக் குவிமாடத்துடன் பல அடுக்குக் கோயிலாக மீண்டும் கட்டப்பட்ட இதற்கு ஒவ்வொரு செவ்வாய்க்கிழமையும் பெருந்திரளான பக்தர்கள் வருகின்றனர்."
+      },
+      "festivals": {
+        "en": [
+          "Ganesh Chaturthi",
+          "Angarki Sankashti Chaturthi"
+        ],
+        "hi": [
+          "गणेश चतुर्थी",
+          "अंगारकी संकष्टी चतुर्थी"
+        ],
+        "te": [
+          "వినాయక చవితి",
+          "అంగారక సంకష్టహర చతుర్థి"
+        ],
+        "ta": [
+          "விநாயகர் சதுர்த்தி",
+          "அங்காரக சங்கடஹர சதுர்த்தி"
+        ]
+      }
+    },
+    {
+      "id": "brihadeeswarar",
+      "deity": "Shiva",
+      "region": "south",
+      "coordinates": {
+        "lat": 10.7828,
+        "lng": 79.1318
+      },
+      "wikiTitles": [
+        "Brihadisvara_Temple,_Thanjavur",
+        "Brihadisvara_Temple"
+      ],
+      "era": {
+        "kind": "dated",
+        "year": 1010,
+        "circa": false
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Tiruchirappalli (TRZ) · 60 km",
+      "railway": "Thanjavur Jn (TJ) · 2 km",
+      "dressCode": "modest",
+      "tint": [
+        "#E6C79C",
+        "#7A4A1E"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "06:00",
+          "12:30"
+        ],
+        [
+          "16:00",
+          "20:30"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "06:00 – 12:30"
+        },
+        {
+          "event": "break",
+          "time": "12:30 – 16:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "16:00 – 20:30"
+        }
+      ],
+      "name": {
+        "en": "Brihadeeswarar Temple",
+        "hi": "बृहदीश्वर मंदिर",
+        "te": "బృహదీశ్వర ఆలయం",
+        "ta": "தஞ்சை பெரிய கோயில்"
+      },
+      "location": {
+        "en": "Thanjavur, Tamil Nadu",
+        "hi": "तंजावुर, तमिलनाडु",
+        "te": "తంజావూరు, తమిళనాడు",
+        "ta": "தஞ்சாவூர், தமிழ்நாடு"
+      },
+      "description": {
+        "en": "A UNESCO World Heritage Chola marvel whose granite vimana has stood for over 1,000 years.",
+        "hi": "यूनेस्को विश्व धरोहर — चोल काल का चमत्कार, जिसका ग्रेनाइट विमान 1,000 वर्षों से अधिक समय से खड़ा है।",
+        "te": "వెయ్యి సంవత్సరాలకు పైగా నిలిచి ఉన్న గ్రానైట్ విమానంతో యునెస్కో ప్రపంచ వారసత్వ చోళ అద్భుతం.",
+        "ta": "ஆயிரம் ஆண்டுகளுக்கு மேலாக நிற்கும் கருங்கல் விமானம் கொண்ட யுனெஸ்கோ உலகப் பாரம்பரியச் சோழர் அதிசயம்."
+      },
+      "history": {
+        "en": "Built by the Chola emperor Rajaraja I and completed in 1010 CE, the 'Big Temple' is one of the largest temples in India. Its vimana rises about 66 m and is crowned by a massive granite capstone, while a monolithic Nandi guards the entrance. It forms part of the UNESCO 'Great Living Chola Temples' site, and its walls preserve rare Chola-era frescoes and inscriptions.",
+        "hi": "चोल सम्राट राजराज प्रथम द्वारा निर्मित और 1010 ई. में पूर्ण हुआ यह 'बड़ा मंदिर' भारत के सबसे विशाल मंदिरों में से एक है। इसका विमान लगभग 66 मीटर ऊँचा है और शीर्ष पर विशाल ग्रेनाइट शिखर-शिला है, जबकि प्रवेश पर एकाश्म नंदी विराजमान हैं। यह यूनेस्को के 'महान जीवंत चोल मंदिर' स्थल का हिस्सा है, और इसकी दीवारों पर दुर्लभ चोलकालीन भित्तिचित्र व शिलालेख सुरक्षित हैं।",
+        "te": "చోళ చక్రవర్తి మొదటి రాజరాజచోళుడు నిర్మించి, క్రీ.శ. 1010లో పూర్తి చేసిన ఈ 'పెద్ద గుడి' భారతదేశంలోని అతిపెద్ద ఆలయాలలో ఒకటి. దీని విమానం సుమారు 66 మీటర్ల ఎత్తు, శిఖరంపై భారీ గ్రానైట్ శిల ఉంటుంది; ప్రవేశ ద్వారం వద్ద ఏకశిలా నంది కొలువై ఉంది. ఇది యునెస్కో 'గ్రేట్ లివింగ్ చోళ టెంపుల్స్'లో భాగం; దీని గోడలపై అరుదైన చోళ కాలపు కుడ్యచిత్రాలు, శాసనాలు ఉన్నాయి.",
+        "ta": "சோழப் பேரரசர் முதலாம் ராஜராஜ சோழனால் கட்டப்பட்டு கி.பி. 1010இல் நிறைவடைந்த 'பெரிய கோயில்', இந்தியாவின் மிகப்பெரிய கோயில்களில் ஒன்று. இதன் விமானம் சுமார் 66 மீட்டர் உயரம், உச்சியில் பிரம்மாண்டமான கருங்கல் சிகரம் உள்ளது; நுழைவாயிலில் ஒற்றைக்கல் நந்தி வீற்றிருக்கிறார். இது யுனெஸ்கோவின் 'அழியாத பெரும் சோழர் கோயில்கள்' தளத்தின் ஒரு பகுதி; சுவர்களில் அரிய சோழர் கால ஓவியங்களும் கல்வெட்டுகளும் உள்ளன."
+      },
+      "festivals": {
+        "en": [
+          "Maha Shivaratri",
+          "Sadhaya Vizha"
+        ],
+        "hi": [
+          "महाशिवरात्रि",
+          "सदय उत्सव"
+        ],
+        "te": [
+          "మహా శివరాత్రి",
+          "సదయ ఉత్సవం"
+        ],
+        "ta": [
+          "மகா சிவராத்திரி",
+          "சதய விழா"
+        ]
+      }
+    },
+    {
+      "id": "thiruparankundram",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 9.8798,
+        "lng": 78.0711
+      },
+      "wikiTitles": [
+        "Subramaniya_Swamy_Temple,_Thiruparankundram",
+        "Thiruparankundram"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Thiruparamkundram_%281%29.jpg/1280px-Thiruparamkundram_%281%29.jpg",
+      "era": {
+        "kind": "dated",
+        "year": 550,
+        "circa": true
+      },
+      "architecture": "cave",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Madurai (IXM) · 8 km",
+      "railway": "Tirupparankundram (TDN) · 1 km",
+      "dressCode": "strict",
+      "website": "https://thiruparankundrammurugan.hrce.tn.gov.in",
+      "tint": [
+        "#FFCC80",
+        "#BF360C"
+      ],
+      "silhouette": 2,
+      "openHours": [
+        [
+          "05:30",
+          "12:30"
+        ],
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "05:30 – 12:30"
+        },
+        {
+          "event": "break",
+          "time": "12:30 – 16:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "16:00 – 21:00"
+        }
+      ],
+      "name": {
+        "en": "Thiruparankundram Murugan Temple",
+        "hi": "तिरुप्परंकुन्ड्रम मुरुगन मंदिर",
+        "te": "తిరుప్పరంకుండ్రం మురుగన్ ఆలయం",
+        "ta": "திருப்பரங்குன்றம் முருகன் கோயில்"
+      },
+      "location": {
+        "en": "Thiruparankundram, Madurai, Tamil Nadu",
+        "hi": "तिरुप्परंकुन्ड्रम, मदुरै, तमिलनाडु",
+        "te": "తిరుప్పరంకుండ్రం, మదురై, తమిళనాడు",
+        "ta": "திருப்பரங்குன்றம், மதுரை, தமிழ்நாடு"
+      },
+      "description": {
+        "en": "The first of Murugan's six abodes, a rock-cut shrine carved into a hill on the edge of Madurai.",
+        "hi": "मुरुगन के छह धामों में पहला, मदुरै के किनारे एक पहाड़ी में तराशा गया शैलकृत मंदिर।",
+        "te": "మదురై శివారులోని కొండను తొలిచి నిర్మించిన, మురుగన్ ఆరు క్షేత్రాలలో మొదటి శిలాలయం.",
+        "ta": "மதுரையின் புறநகரில் மலையைக் குடைந்து அமைக்கப்பட்ட, முருகனின் முதல் படைவீடு."
+      },
+      "history": {
+        "en": "Thiruparankundram is the first of the Arupadai Veedu. Here, after his victory over the asura Surapadman, Murugan is said to have married Deivanai, daughter of Indra, and so the temple is a favoured place for weddings. The original rock-cut shrine was hewn by the Pandyas around the 6th century CE, and the sanctum also houses Shiva as Parangirinathar, Vishnu, Vinayaka and Durga. Kanda Sashti in the month of Aippasi is its biggest festival.",
+        "hi": "तिरुप्परंकुन्ड्रम अरुपडै वीडु का पहला धाम है। कहा जाता है कि असुर सूरपद्मन पर विजय के बाद मुरुगन ने यहीं इंद्र की पुत्री देवयानै से विवाह किया, इसलिए यह मंदिर विवाहों के लिए प्रिय स्थान है। मूल शैलकृत मंदिर लगभग छठी शताब्दी ईस्वी में पांड्यों ने तराशा था, और गर्भगृह में परंगिरिनाथर रूप में शिव, विष्णु, विनायक और दुर्गा भी विराजमान हैं। ऐप्पसी मास का कंद षष्ठी यहाँ का सबसे बड़ा उत्सव है।",
+        "te": "తిరుప్పరంకుండ్రం అరుపడై వీడులలో మొదటిది. అసురుడు సూరపద్ముని జయించిన తర్వాత మురుగన్ ఇక్కడే ఇంద్రుని కుమార్తె దేవసేనను వివాహమాడాడని ప్రతీతి; అందుకే ఈ ఆలయం వివాహాలకు ప్రసిద్ధి. అసలు శిలాలయాన్ని సుమారు క్రీ.శ. 6వ శతాబ్దంలో పాండ్యులు తొలిచారు. గర్భగుడిలో పరంగిరినాథర్‌గా శివుడు, విష్ణువు, వినాయకుడు, దుర్గ కూడా కొలువై ఉన్నారు. ఐప్పసి మాసంలో జరిగే స్కంద షష్ఠి ఇక్కడి అతిపెద్ద ఉత్సవం.",
+        "ta": "அறுபடை வீடுகளில் முதல் படைவீடு திருப்பரங்குன்றம். சூரபத்மனை வென்ற பின் முருகன் இங்கு இந்திரனின் மகள் தெய்வானையை மணந்தார் என்பது ஐதீகம்; எனவே இக்கோயில் திருமணங்களுக்குப் புகழ்பெற்றது. மூலக் குடைவரைக் கோயில் ஏறத்தாழ கி.பி. 6ஆம் நூற்றாண்டில் பாண்டியர்களால் குடையப்பட்டது. கருவறையில் பரங்கிரிநாதராகச் சிவன், திருமால், விநாயகர், துர்க்கை ஆகியோரும் உள்ளனர். ஐப்பசி மாதக் கந்த சஷ்டி இங்குப் பெருவிழா."
+      },
+      "festivals": {
+        "en": [
+          "Skanda Sashti",
+          "Panguni Uthiram",
+          "Karthigai Deepam"
+        ],
+        "hi": [
+          "स्कंद षष्ठी",
+          "पंगुनी उत्तिरम",
+          "कार्तिगै दीपम"
+        ],
+        "te": [
+          "స్కంద షష్ఠి",
+          "పంగుని ఉత్తిరం",
+          "కార్తీక దీపం"
+        ],
+        "ta": [
+          "கந்த சஷ்டி",
+          "பங்குனி உத்திரம்",
+          "கார்த்திகை தீபம்"
+        ]
+      }
+    },
+    {
+      "id": "tiruchendur",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 8.4964,
+        "lng": 78.1253
+      },
+      "wikiTitles": [
+        "Subramaniya_Swamy_Temple,_Tiruchendur",
+        "Tiruchendur_Murugan_Temple"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Thiruchendur11.jpg/1280px-Thiruchendur11.jpg",
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Thoothukudi (TCR) · 30 km",
+      "railway": "Tiruchendur (TCN) · 1 km",
+      "dressCode": "strict",
+      "website": "https://tiruchendurmurugan.hrce.tn.gov.in",
+      "tint": [
+        "#90CAF9",
+        "#0D47A1"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "05:00",
+          "21:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "open",
+          "time": "05:00"
+        },
+        {
+          "event": "darshan",
+          "time": "05:00 – 21:00"
+        },
+        {
+          "event": "close",
+          "time": "21:00"
+        }
+      ],
+      "name": {
+        "en": "Tiruchendur Murugan Temple",
+        "hi": "तिरुच्चेंदूर मुरुगन मंदिर",
+        "te": "తిరుచెందూర్ మురుగన్ ఆలయం",
+        "ta": "திருச்செந்தூர் முருகன் கோயில்"
+      },
+      "location": {
+        "en": "Tiruchendur, Thoothukudi, Tamil Nadu",
+        "hi": "तिरुच्चेंदूर, थूथुकुडी, तमिलनाडु",
+        "te": "తిరుచెందూర్, తూత్తుకుడి, తమిళనాడు",
+        "ta": "திருச்செந்தூர், தூத்துக்குடி, தமிழ்நாடு"
+      },
+      "description": {
+        "en": "The seashore abode of Murugan, where he is said to have vanquished the asura Surapadman.",
+        "hi": "समुद्र तट पर स्थित मुरुगन का धाम, जहाँ उन्होंने असुर सूरपद्मन का संहार किया था।",
+        "te": "అసురుడు సూరపద్ముని సంహరించిన చోటుగా ప్రసిద్ధమైన, సముద్రతీరంలోని మురుగన్ క్షేత్రం.",
+        "ta": "சூரபத்மனை முருகன் வென்ற இடமாகப் போற்றப்படும், கடற்கரையில் அமைந்த படைவீடு."
+      },
+      "history": {
+        "en": "Tiruchendur, the second of the Arupadai Veedu, is the only one of the six on the seashore rather than a hill. Here Murugan is said to have defeated the asura Surapadman, and the battle is re-enacted every year as Soorasamharam on the sixth day of Kanda Sashti, drawing huge crowds to the beach. Pilgrims bathe in the sea and in the Nazhi Kinaru spring before darshan. The temple is managed by the Tamil Nadu HR&CE Department.",
+        "hi": "तिरुच्चेंदूर अरुपडै वीडु का दूसरा धाम है और छह में से एकमात्र ऐसा धाम है जो पहाड़ी पर नहीं, समुद्र तट पर है। मान्यता है कि यहीं मुरुगन ने असुर सूरपद्मन को पराजित किया; यह युद्ध हर वर्ष कंद षष्ठी के छठे दिन 'सूरसंहारम्' के रूप में दोहराया जाता है, जिसे देखने तट पर भारी भीड़ उमड़ती है। दर्शन से पहले श्रद्धालु समुद्र और नाळि किणरु जलस्रोत में स्नान करते हैं। मंदिर का प्रबंधन तमिलनाडु का HR&CE विभाग करता है।",
+        "te": "అరుపడై వీడులలో రెండవది తిరుచెందూర్; ఆరింటిలో కొండపై కాకుండా సముద్రతీరంలో ఉన్నది ఇదొక్కటే. మురుగన్ ఇక్కడే సూరపద్ముని ఓడించాడని విశ్వాసం; ఆ యుద్ధాన్ని ఏటా స్కంద షష్ఠి ఆరవ రోజున 'సూరసంహారం'గా ప్రదర్శిస్తారు, దానిని చూడటానికి తీరానికి భారీగా భక్తులు తరలివస్తారు. దర్శనానికి ముందు భక్తులు సముద్రంలో, నాళి కిణరు బావిలో స్నానం చేస్తారు. ఆలయాన్ని తమిళనాడు HR&CE శాఖ నిర్వహిస్తుంది.",
+        "ta": "அறுபடை வீடுகளில் இரண்டாவது திருச்செந்தூர்; ஆறில் மலையில் அல்லாமல் கடற்கரையில் அமைந்தது இது ஒன்றே. முருகன் இங்குச் சூரபத்மனை வென்றார் என்பது நம்பிக்கை; அப்போர் ஆண்டுதோறும் கந்த சஷ்டியின் ஆறாம் நாள் 'சூரசம்ஹாரம்' ஆக நடத்தப்படுகிறது, அதைக் காணக் கடற்கரையில் பெருந்திரளான பக்தர்கள் கூடுகின்றனர். தரிசனத்திற்கு முன் பக்தர்கள் கடலிலும் நாழிக் கிணற்றிலும் நீராடுகின்றனர். கோயிலைத் தமிழ்நாடு இந்து சமய அறநிலையத் துறை நிர்வகிக்கிறது."
+      },
+      "festivals": {
+        "en": [
+          "Skanda Sashti",
+          "Vaikasi Visakam",
+          "Masi Festival"
+        ],
+        "hi": [
+          "स्कंद षष्ठी",
+          "वैकासी विशाकम",
+          "मासी उत्सव"
+        ],
+        "te": [
+          "స్కంద షష్ఠి",
+          "వైకాసి విశాఖం",
+          "మాసి ఉత్సవం"
+        ],
+        "ta": [
+          "கந்த சஷ்டி",
+          "வைகாசி விசாகம்",
+          "மாசித் திருவிழா"
+        ]
+      }
+    },
+    {
+      "id": "palani",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 10.4383,
+        "lng": 77.5195
+      },
+      "wikiTitles": [
+        "Palani_Murugan_Temple"
+      ],
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Coimbatore (CJB) · 110 km",
+      "railway": "Palani (PLNI) · 2 km",
+      "dressCode": "strict",
+      "website": "https://palani.hrce.tn.gov.in",
+      "tint": [
+        "#C5E1A5",
+        "#33691E"
+      ],
+      "silhouette": 2,
+      "openHours": [
+        [
+          "06:00",
+          "20:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "open",
+          "time": "06:00"
+        },
+        {
+          "event": "darshan",
+          "time": "06:00 – 20:00"
+        },
+        {
+          "event": "close",
+          "time": "20:00"
+        }
+      ],
+      "name": {
+        "en": "Palani Murugan Temple",
+        "hi": "पलनी मुरुगन मंदिर",
+        "te": "పళని మురుగన్ ఆలయం",
+        "ta": "பழனி முருகன் கோயில்"
+      },
+      "location": {
+        "en": "Palani, Tamil Nadu",
+        "hi": "पलनी, तमिलनाडु",
+        "te": "పళని, తమిళనాడు",
+        "ta": "பழனி, தமிழ்நாடு"
+      },
+      "description": {
+        "en": "One of the six sacred abodes of Lord Murugan, atop Sivagiri hill.",
+        "hi": "भगवान मुरुगन के छह पवित्र धामों में से एक, शिवगिरि पहाड़ी के शिखर पर।",
+        "te": "శివగిరి కొండపై వెలసిన, సుబ్రహ్మణ్య స్వామి ఆరు పవిత్ర క్షేత్రాలలో ఒకటి.",
+        "ta": "சிவகிரி மலையுச்சியில் அமைந்த, முருகப்பெருமானின் ஆறுபடை வீடுகளில் ஒன்று."
+      },
+      "history": {
+        "en": "Palani is the third of the Arupadai Veedu, the six abodes of Lord Murugan. Legend says the young Murugan came here after losing a contest for a divine fruit, giving the place its name 'Pazham Nee' — 'You are the fruit'. The idol of Dhandayuthapani is believed to have been made by the siddha Bhogar from navapashanam, a blend of nine minerals. Pilgrims climb the hill's steps, or ride the winch and rope car, especially during Thai Poosam.",
+        "hi": "पलनी भगवान मुरुगन के छह धामों — अरुपडै वीडु — में तीसरा है। कथा है कि दिव्य फल की प्रतियोगिता हारने के बाद बाल मुरुगन यहाँ आए, और इसी से स्थान का नाम पड़ा 'पळम् नी' — 'तुम ही फल हो'। माना जाता है कि दण्डायुधपाणि की प्रतिमा सिद्ध भोगर ने नौ खनिजों के मिश्रण 'नवपाषाण' से बनाई थी। श्रद्धालु सीढ़ियों से, या विंच और रोपवे से पहाड़ी पर चढ़ते हैं, विशेषकर थाई पूसम के अवसर पर।",
+        "te": "సుబ్రహ్మణ్య స్వామి ఆరు క్షేత్రాలైన అరుపడై వీడులలో పళని మూడవది. దివ్య ఫలం కోసం జరిగిన పోటీలో ఓడిన బాల మురుగన్ ఇక్కడికి వచ్చాడని, అందుకే 'పళం నీ' — 'నీవే ఫలం' అనే పేరు వచ్చిందని పురాణం. దండాయుధపాణి విగ్రహాన్ని సిద్ధుడు భోగర్ తొమ్మిది ఖనిజాల మిశ్రమమైన 'నవపాషాణం'తో తయారు చేశాడని విశ్వాసం. భక్తులు మెట్ల మార్గంలో లేదా వించ్, రోప్‌కార్ ద్వారా కొండ ఎక్కుతారు — ముఖ్యంగా తైపూసం సమయంలో.",
+        "ta": "முருகனின் ஆறுபடை வீடுகளில் பழனி மூன்றாவது படைவீடு. ஞானப்பழப் போட்டியில் தோற்ற பாலமுருகன் இங்கு வந்தார் என்றும், அதனால் 'பழம் நீ' என்ற பெயர் வந்தது என்றும் புராணம் கூறுகிறது. தண்டாயுதபாணி சிலை, சித்தர் போகரால் ஒன்பது கனிமங்களின் கலவையான நவபாஷாணத்தால் செய்யப்பட்டது என நம்பப்படுகிறது. பக்தர்கள் படிகள் வழியாகவோ, இழுவை ரயில், ரோப் கார் மூலமாகவோ மலையேறுகின்றனர் — குறிப்பாக தைப்பூசத்தின்போது."
+      },
+      "festivals": {
+        "en": [
+          "Thai Poosam",
+          "Panguni Uthiram"
+        ],
+        "hi": [
+          "थाई पूसम",
+          "पंगुनी उत्तिरम"
+        ],
+        "te": [
+          "తైపూసం",
+          "పంగుని ఉత్తిరం"
+        ],
+        "ta": [
+          "தைப்பூசம்",
+          "பங்குனி உத்திரம்"
+        ]
+      }
+    },
+    {
+      "id": "swamimalai",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 10.9568,
+        "lng": 79.3258
+      },
+      "wikiTitles": [
+        "Swaminatha_Swamy_Temple",
+        "Swamimalai_Murugan_Temple"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Swamimalai_Murugan_Temple.jpg/1280px-Swamimalai_Murugan_Temple.jpg",
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Tiruchirappalli (TRZ) · 95 km",
+      "railway": "Kumbakonam (KMU) · 8 km",
+      "dressCode": "strict",
+      "website": "",
+      "tint": [
+        "#FFE082",
+        "#E65100"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "05:30",
+          "12:00"
+        ],
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "05:30 – 12:00"
+        },
+        {
+          "event": "break",
+          "time": "12:00 – 16:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "16:00 – 21:00"
+        }
+      ],
+      "name": {
+        "en": "Swamimalai Swaminatha Swamy Temple",
+        "hi": "स्वामीमलै स्वामीनाथ स्वामी मंदिर",
+        "te": "స్వామిమలై స్వామినాథ స్వామి ఆలయం",
+        "ta": "சுவாமிமலை சுவாமிநாத சுவாமி கோயில்"
+      },
+      "location": {
+        "en": "Swamimalai, Kumbakonam, Tamil Nadu",
+        "hi": "स्वामीमलै, कुंभकोणम, तमिलनाडु",
+        "te": "స్వామిమలై, కుంభకోణం, తమిళనాడు",
+        "ta": "சுவாமிமலை, கும்பகோணம், தமிழ்நாடு"
+      },
+      "description": {
+        "en": "The abode where the young Murugan taught the meaning of 'Om' to his father Shiva.",
+        "hi": "वह धाम जहाँ बाल मुरुगन ने अपने पिता शिव को 'ॐ' का अर्थ समझाया।",
+        "te": "బాల మురుగన్ తన తండ్రి శివునికి 'ఓం' అర్థాన్ని బోధించిన క్షేత్రం.",
+        "ta": "பாலமுருகன் தந்தை சிவனுக்கு 'ஓம்' எனும் பிரணவப் பொருளை உபதேசித்த படைவீடு."
+      },
+      "history": {
+        "en": "Swamimalai, the fourth of the Arupadai Veedu, stands on the banks of a tributary of the Kaveri near Kumbakonam. Legend says Murugan explained the meaning of the Pranava mantra 'Om' to Shiva here, earning the name Swaminatha — 'teacher of the Lord'. The shrine sits on a 60-ft artificial hillock reached by sixty steps, each named after one of the sixty years of the Tamil calendar, while shrines to Shiva (Sundareswarar) and Meenakshi stand at its foot. Vaikasi Visakam is the main festival.",
+        "hi": "स्वामीमलै अरुपडै वीडु का चौथा धाम है, जो कुंभकोणम के पास कावेरी की एक सहायक नदी के तट पर स्थित है। कथा है कि यहीं मुरुगन ने शिव को प्रणव मंत्र 'ॐ' का अर्थ समझाया और 'स्वामीनाथ' — 'स्वामी के गुरु' — कहलाए। मंदिर 60 फ़ीट ऊँचे कृत्रिम टीले पर है, जहाँ तक साठ सीढ़ियाँ जाती हैं, जिनमें से हर एक का नाम तमिल पंचांग के साठ वर्षों में से एक पर है; टीले के नीचे शिव (सुंदरेश्वर) और मीनाक्षी के मंदिर हैं। वैकासी विशाकम यहाँ का प्रमुख उत्सव है।",
+        "te": "అరుపడై వీడులలో నాల్గవది స్వామిమలై; ఇది కుంభకోణం సమీపంలో కావేరి ఉపనది ఒడ్డున ఉంది. మురుగన్ ఇక్కడే శివునికి ప్రణవ మంత్రం 'ఓం' అర్థాన్ని వివరించి 'స్వామినాథుడు' — 'స్వామికే గురువు' — అయ్యాడని పురాణం. ఆలయం 60 అడుగుల కృత్రిమ గుట్టపై ఉంది; తమిళ పంచాంగంలోని అరవై సంవత్సరాల పేర్లతో ఉన్న అరవై మెట్లు పైకి దారితీస్తాయి. గుట్ట దిగువన శివుడు (సుందరేశ్వరర్), మీనాక్షి ఆలయాలు ఉన్నాయి. వైకాసి విశాఖం ప్రధాన ఉత్సవం.",
+        "ta": "அறுபடை வீடுகளில் நான்காவது சுவாமிமலை; கும்பகோணம் அருகே காவிரியின் கிளை நதிக்கரையில் உள்ளது. முருகன் இங்குச் சிவனுக்குப் பிரணவ மந்திரமான 'ஓம்' என்பதன் பொருளை உபதேசித்து 'சுவாமிநாதன்' — 'தந்தைக்கு உபதேசித்த குரு' — எனப் பெயர் பெற்றார் என்பது புராணம். கோயில் 60 அடி உயரச் செயற்கைக் குன்றின் மீது உள்ளது; தமிழ் ஆண்டுகள் அறுபதின் பெயர்களைக் கொண்ட அறுபது படிகள் மேலே செல்கின்றன. அடிவாரத்தில் சுந்தரேசுவரர், மீனாட்சி சன்னதிகள் உள்ளன. வைகாசி விசாகம் முக்கியத் திருவிழா."
+      },
+      "festivals": {
+        "en": [
+          "Vaikasi Visakam",
+          "Skanda Sashti",
+          "Thai Poosam"
+        ],
+        "hi": [
+          "वैकासी विशाकम",
+          "स्कंद षष्ठी",
+          "थाई पूसम"
+        ],
+        "te": [
+          "వైకాసి విశాఖం",
+          "స్కంద షష్ఠి",
+          "తైపూసం"
+        ],
+        "ta": [
+          "வைகாசி விசாகம்",
+          "கந்த சஷ்டி",
+          "தைப்பூசம்"
+        ]
+      }
+    },
+    {
+      "id": "tiruttani",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 13.1718,
+        "lng": 79.6038
+      },
+      "wikiTitles": [
+        "Subramaniya_Swamy_Temple,_Tiruttani",
+        "Thiruthani_Murugan_Temple"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Thiruttani_Temple_Rajagopuram.jpg/1280px-Thiruttani_Temple_Rajagopuram.jpg",
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        11,
+        3
+      ],
+      "airport": "Chennai (MAA) · 85 km",
+      "railway": "Tiruttani (TRT) · 2 km",
+      "dressCode": "strict",
+      "website": "https://tiruttanimurugan.hrce.tn.gov.in",
+      "tint": [
+        "#F48FB1",
+        "#880E4F"
+      ],
+      "silhouette": 2,
+      "openHours": [
+        [
+          "05:45",
+          "21:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "open",
+          "time": "05:45"
+        },
+        {
+          "event": "darshan",
+          "time": "05:45 – 21:00"
+        },
+        {
+          "event": "close",
+          "time": "21:00"
+        }
+      ],
+      "name": {
+        "en": "Tiruttani Murugan Temple",
+        "hi": "तिरुत्तणि मुरुगन मंदिर",
+        "te": "తిరుత్తణి మురుగన్ ఆలయం",
+        "ta": "திருத்தணி முருகன் கோயில்"
+      },
+      "location": {
+        "en": "Tiruttani, Tiruvallur, Tamil Nadu",
+        "hi": "तिरुत्तणि, तिरुवल्लूर, तमिलनाडु",
+        "te": "తిరుత్తణి, తిరువళ్లూరు, తమిళనాడు",
+        "ta": "திருத்தணி, திருவள்ளூர், தமிழ்நாடு"
+      },
+      "description": {
+        "en": "A hilltop abode where Murugan rested after his battle and married Valli; 365 steps lead to the shrine.",
+        "hi": "पहाड़ी पर स्थित वह धाम जहाँ युद्ध के बाद मुरुगन ने विश्राम किया और वल्ली से विवाह किया; मंदिर तक 365 सीढ़ियाँ हैं।",
+        "te": "యుద్ధం తర్వాత మురుగన్ శాంతించి, వల్లిని వివాహమాడిన కొండపై క్షేత్రం; ఆలయానికి 365 మెట్లు ఉన్నాయి.",
+        "ta": "போருக்குப் பின் முருகன் சினம் தணிந்து வள்ளியை மணந்த மலைக்கோயில்; சன்னதிக்கு 365 படிகள் உள்ளன."
+      },
+      "history": {
+        "en": "Tiruttani, the fifth of the Arupadai Veedu, is where Murugan is said to have come to calm his anger after slaying Surapadman — 'tanigai' means to subside — and where he married Valli. Unusually, the deity here holds a vajra (thunderbolt) rather than his vel and has an elephant, not a peacock, as his mount. The 365 steps up the hill, one for each day of the year, are climbed in a special Padi Thiruvizha on New Year's Eve, and Aadi Krithigai brings the biggest crowds.",
+        "hi": "तिरुत्तणि अरुपडै वीडु का पाँचवाँ धाम है। मान्यता है कि सूरपद्मन का वध करने के बाद मुरुगन अपना क्रोध शांत करने यहाँ आए — 'तणिगै' का अर्थ है शांत होना — और यहीं उन्होंने वल्ली से विवाह किया। विशेष बात यह है कि यहाँ देवता वेल के स्थान पर वज्र धारण करते हैं और उनका वाहन मोर नहीं, हाथी है। वर्ष के हर दिन के लिए एक, कुल 365 सीढ़ियाँ नववर्ष की पूर्व संध्या पर 'पडि तिरुविऴा' में चढ़ी जाती हैं, और आडि कृत्तिकै पर सबसे अधिक भीड़ होती है।",
+        "te": "అరుపడై వీడులలో ఐదవది తిరుత్తణి. సూరపద్ముని సంహరించిన తర్వాత మురుగన్ తన కోపాన్ని చల్లార్చుకోవడానికి ఇక్కడికి వచ్చాడని — 'తణిగై' అంటే శాంతించడం — ఇక్కడే వల్లిని పెళ్లాడాడని విశ్వాసం. ఇక్కడ స్వామి వేల్‌కు బదులు వజ్రాయుధం ధరించి, నెమలికి బదులు ఏనుగును వాహనంగా కలిగి ఉండటం విశేషం. సంవత్సరంలోని ప్రతి రోజుకు ఒకటి చొప్పున ఉన్న 365 మెట్లను నూతన సంవత్సర సందర్భంగా 'పడి తిరువిళా'లో ఎక్కుతారు; ఆడి కృత్తికకు అత్యధిక భక్తులు వస్తారు.",
+        "ta": "அறுபடை வீடுகளில் ஐந்தாவது திருத்தணி. சூரபத்மனை வதைத்த பின் முருகன் சினம் தணிய இங்கு வந்தார் — அதனால் 'தணிகை' — என்றும், இங்கு வள்ளியை மணந்தார் என்றும் புராணம். இங்கு இறைவன் வேலுக்குப் பதில் வஜ்ரவேல் ஏந்தி, மயிலுக்குப் பதில் யானையை வாகனமாகக் கொண்டிருப்பது சிறப்பு. ஆண்டின் நாட்களைக் குறிக்கும் 365 படிகளில் புத்தாண்டை ஒட்டிப் 'படித் திருவிழா' நடைபெறுகிறது; ஆடிக் கிருத்திகைக்குப் பெருந்திரள் கூடுகிறது."
+      },
+      "festivals": {
+        "en": [
+          "Aadi Krithigai",
+          "Skanda Sashti",
+          "Padi Thiruvizha"
+        ],
+        "hi": [
+          "आडि कृत्तिकै",
+          "स्कंद षष्ठी",
+          "पडि तिरुविऴा"
+        ],
+        "te": [
+          "ఆడి కృత్తిక",
+          "స్కంద షష్ఠి",
+          "పడి తిరువిళా"
+        ],
+        "ta": [
+          "ஆடிக் கிருத்திகை",
+          "கந்த சஷ்டி",
+          "படித் திருவிழா"
+        ]
+      }
+    },
+    {
+      "id": "pazhamudircholai",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 10.0941,
+        "lng": 78.2234
+      },
+      "wikiTitles": [
+        "Murugan_Temple,_Pazhamudircholai",
+        "Pazhamudircholai"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Pazhamuthir_solai_Murugan_1.JPG/1280px-Pazhamuthir_solai_Murugan_1.JPG",
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        9,
+        2
+      ],
+      "airport": "Madurai (IXM) · 30 km",
+      "railway": "Madurai Jn (MDU) · 25 km",
+      "dressCode": "modest",
+      "website": "",
+      "tint": [
+        "#A5D6A7",
+        "#1B5E20"
+      ],
+      "silhouette": 2,
+      "openHours": [
+        [
+          "06:00",
+          "12:30"
+        ],
+        [
+          "16:00",
+          "20:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "06:00 – 12:30"
+        },
+        {
+          "event": "break",
+          "time": "12:30 – 16:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "16:00 – 20:00"
+        }
+      ],
+      "name": {
+        "en": "Pazhamudircholai Murugan Temple",
+        "hi": "पऴमुदिरचोलै मुरुगन मंदिर",
+        "te": "పళముదిర్‌చోలై మురుగన్ ఆలయం",
+        "ta": "பழமுதிர்சோலை முருகன் கோயில்"
+      },
+      "location": {
+        "en": "Solaimalai, near Alagar Koil, Madurai, Tamil Nadu",
+        "hi": "सोलैमलै, अऴगर कोविल के पास, मदुरै, तमिलनाडु",
+        "te": "సోలైమలై, అళగర్ కోయిల్ సమీపం, మదురై, తమిళనాడు",
+        "ta": "சோலைமலை, அழகர் கோயில் அருகில், மதுரை, தமிழ்நாடு"
+      },
+      "description": {
+        "en": "The sixth abode, set in the forested Solaimalai hills above Alagar Koil.",
+        "hi": "छठा धाम, अऴगर कोविल के ऊपर सोलैमलै की वनाच्छादित पहाड़ियों में स्थित।",
+        "te": "అళగర్ కోయిల్ పైభాగంలో, సోలైమలై అడవి కొండల్లో వెలసిన ఆరవ క్షేత్రం.",
+        "ta": "அழகர் கோயிலுக்கு மேலே, சோலைமலைக் காட்டில் அமைந்த ஆறாம் படைவீடு."
+      },
+      "history": {
+        "en": "Pazhamudircholai, the sixth of the Arupadai Veedu, lies in the wooded hills above the Kallazhagar temple near Madurai. Its name means 'grove of ripe fruit'. Legend tells how the young Murugan, disguised as a cowherd boy, teased the poet Avvaiyar by asking whether she wanted 'hot' or 'cold' fruit from a jamun (naval) tree — a lesson in humility. The Noopura Gangai spring further up the hill is sacred to pilgrims.",
+        "hi": "पऴमुदिरचोलै अरुपडै वीडु का छठा धाम है, जो मदुरै के पास कल्लऴगर मंदिर के ऊपर वनाच्छादित पहाड़ियों में स्थित है। इसके नाम का अर्थ है 'पके फलों का उपवन'। कथा है कि बाल मुरुगन ने ग्वाले का वेश धरकर कवयित्री अव्वैयार से जामुन के पेड़ के नीचे पूछा कि उन्हें 'गरम' फल चाहिए या 'ठंडा' — यह विनम्रता का पाठ था। पहाड़ी पर और ऊपर स्थित नूपुर गंगै जलस्रोत तीर्थयात्रियों के लिए पवित्र है।",
+        "te": "అరుపడై వీడులలో ఆరవది పళముదిర్‌చోలై; ఇది మదురై సమీపంలోని కళ్లళగర్ ఆలయం పైన అడవి కొండల్లో ఉంది. దీని పేరుకు 'పండిన పండ్ల తోట' అని అర్థం. బాల మురుగన్ పశువుల కాపరి వేషంలో నేరేడు చెట్టు కింద కవయిత్రి అవ్వైయార్‌ను 'వేడి' పండు కావాలా, 'చల్లని' పండు కావాలా అని అడిగి వినయ పాఠం నేర్పాడని కథ. కొండపై మరింత ఎత్తులో ఉన్న నూపుర గంగై జలధార భక్తులకు పవిత్రమైనది.",
+        "ta": "அறுபடை வீடுகளில் ஆறாவது பழமுதிர்சோலை; மதுரை அருகே கள்ளழகர் கோயிலுக்கு மேலே காட்டு மலையில் உள்ளது. 'பழம் முதிர்ந்த சோலை' என்பது இதன் பொருள். ஆடு மேய்க்கும் சிறுவனாக வந்த முருகன், நாவல் மரத்தடியில் ஔவையாரிடம் 'சுட்ட பழம் வேண்டுமா, சுடாத பழம் வேண்டுமா?' எனக் கேட்டு அடக்கத்தைக் கற்பித்த கதை இங்குத் தொடர்புடையது. மலையின் மேலே உள்ள நூபுர கங்கை தீர்த்தம் பக்தர்களுக்குப் புனிதமானது."
+      },
+      "festivals": {
+        "en": [
+          "Skanda Sashti",
+          "Vaikasi Visakam",
+          "Karthigai Deepam"
+        ],
+        "hi": [
+          "स्कंद षष्ठी",
+          "वैकासी विशाकम",
+          "कार्तिगै दीपम"
+        ],
+        "te": [
+          "స్కంద షష్ఠి",
+          "వైకాసి విశాఖం",
+          "కార్తీక దీపం"
+        ],
+        "ta": [
+          "கந்த சஷ்டி",
+          "வைகாசி விசாகம்",
+          "கார்த்திகை தீபம்"
+        ]
+      }
+    },
+    {
+      "id": "marudhamalai",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 11.0466,
+        "lng": 76.8535
+      },
+      "wikiTitles": [
+        "Marudhamalai"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Maruthamalai_Rajagopuram_1.jpg/1280px-Maruthamalai_Rajagopuram_1.jpg",
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Coimbatore (CJB) · 22 km",
+      "railway": "Coimbatore Jn (CBE) · 15 km",
+      "dressCode": "modest",
+      "website": "https://marudhamalaimurugan.hrce.tn.gov.in",
+      "tint": [
+        "#C5E1A5",
+        "#33691E"
+      ],
+      "silhouette": 2,
+      "openHours": [
+        [
+          "06:00",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "20:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "06:00 – 13:00"
+        },
+        {
+          "event": "break",
+          "time": "13:00 – 14:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "14:00 – 20:00"
+        }
+      ],
+      "name": {
+        "en": "Marudhamalai Murugan Temple",
+        "hi": "मरुदमलै मुरुगन मंदिर",
+        "te": "మరుదమలై మురుగన్ ఆలయం",
+        "ta": "மருதமலை முருகன் கோயில்"
+      },
+      "location": {
+        "en": "Marudhamalai, Coimbatore, Tamil Nadu",
+        "hi": "मरुदमलै, कोयंबटूर, तमिलनाडु",
+        "te": "మరుదమలై, కోయంబత్తూరు, తమిళనాడు",
+        "ta": "மருதமலை, கோயம்புத்தூர், தமிழ்நாடு"
+      },
+      "description": {
+        "en": "A hilltop Murugan shrine in the Western Ghats, revered as an unofficial 'seventh abode'.",
+        "hi": "पश्चिमी घाट में पहाड़ी पर स्थित मुरुगन मंदिर, जिसे अनौपचारिक रूप से 'सातवाँ धाम' माना जाता है।",
+        "te": "పశ్చిమ కనుమల్లో కొండపై వెలసిన మురుగన్ ఆలయం; దీనిని అనధికారికంగా 'ఏడవ క్షేత్రం'గా కొలుస్తారు.",
+        "ta": "மேற்குத் தொடர்ச்சி மலையில் அமைந்த, 'ஏழாம் படைவீடு' எனப் போற்றப்படும் மலைக்கோயில்."
+      },
+      "history": {
+        "en": "Marudhamalai rises on a spur of the Western Ghats on the western edge of Coimbatore. Murugan is worshipped here as Marudhachalamurthy, 'lord of the hill of marudham trees', and devotees often call it the seventh abode. The hill is linked with the siddha Pambatti Siddhar, whose cave shrine lies near the main temple, and its medicinal herbs and springs draw visitors as much as the temple does. Thai Poosam and Skanda Sashti are celebrated with processions up the hill.",
+        "hi": "मरुदमलै कोयंबटूर के पश्चिमी छोर पर पश्चिमी घाट की एक पहाड़ी पर स्थित है। यहाँ मुरुगन 'मरुदाचलमूर्ति' — 'मरुदम वृक्षों वाली पहाड़ी के स्वामी' — के रूप में पूजे जाते हैं, और भक्त इसे अक्सर सातवाँ धाम कहते हैं। पहाड़ी सिद्ध पाम्बाट्टि सिद्धर से जुड़ी है, जिनकी गुफा मुख्य मंदिर के पास है; यहाँ की औषधीय जड़ी-बूटियाँ और झरने भी लोगों को आकर्षित करते हैं। थाई पूसम और स्कंद षष्ठी पर पहाड़ी पर शोभायात्राएँ निकलती हैं।",
+        "te": "కోయంబత్తూరు పశ్చిమ అంచున పశ్చిమ కనుమల కొండపై మరుదమలై ఉంది. ఇక్కడ మురుగన్ 'మరుదాచలమూర్తి' — 'మరుద వృక్షాల కొండకు అధిపతి' — గా పూజలందుకుంటాడు; భక్తులు దీనిని ఏడవ క్షేత్రంగా పిలుస్తారు. ఈ కొండ సిద్ధుడు పాంబాట్టి సిద్ధర్‌తో ముడిపడి ఉంది; ఆయన గుహాలయం ప్రధాన ఆలయానికి సమీపంలో ఉంది. ఇక్కడి ఔషధ మూలికలు, జలధారలు కూడా సందర్శకులను ఆకర్షిస్తాయి. తైపూసం, స్కంద షష్ఠి సందర్భంగా కొండపై ఊరేగింపులు జరుగుతాయి.",
+        "ta": "கோயம்புத்தூரின் மேற்கு எல்லையில் மேற்குத் தொடர்ச்சி மலையின் ஒரு குன்றில் மருதமலை அமைந்துள்ளது. இங்கு முருகன் 'மருதாசலமூர்த்தி' — 'மருத மரங்கள் நிறைந்த மலையின் இறைவன்' — ஆக வழிபடப்படுகிறார்; பக்தர்கள் இதனை ஏழாம் படைவீடு என்கின்றனர். இம்மலை பாம்பாட்டிச் சித்தருடன் தொடர்புடையது; அவரது குகைச் சன்னதி முதன்மைக் கோயிலின் அருகில் உள்ளது. இங்குள்ள மூலிகைகளும் சுனைகளும் பலரை ஈர்க்கின்றன. தைப்பூசம், கந்த சஷ்டி நாட்களில் மலைமேல் ஊர்வலங்கள் நடைபெறுகின்றன."
+      },
+      "festivals": {
+        "en": [
+          "Thai Poosam",
+          "Skanda Sashti"
+        ],
+        "hi": [
+          "थाई पूसम",
+          "स्कंद षष्ठी"
+        ],
+        "te": [
+          "తైపూసం",
+          "స్కంద షష్ఠి"
+        ],
+        "ta": [
+          "தைப்பூசம்",
+          "கந்த சஷ்டி"
+        ]
+      }
+    },
+    {
+      "id": "vadapalani",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 13.0528,
+        "lng": 80.2136
+      },
+      "wikiTitles": [
+        "Vadapalani_Andavar_Temple"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Vadapalani_murugan_temple_tank.jpg/1280px-Vadapalani_murugan_temple_tank.jpg",
+      "era": {
+        "kind": "dated",
+        "year": 1920,
+        "circa": true
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        11,
+        2
+      ],
+      "airport": "Chennai (MAA) · 12 km",
+      "railway": "Kodambakkam (MKK) · 2 km",
+      "dressCode": "modest",
+      "website": "https://vadapalaniandavar.hrce.tn.gov.in",
+      "tint": [
+        "#FFAB91",
+        "#BF360C"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "05:30",
+          "12:00"
+        ],
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "05:30 – 12:00"
+        },
+        {
+          "event": "break",
+          "time": "12:00 – 16:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "16:00 – 21:00"
+        }
+      ],
+      "name": {
+        "en": "Vadapalani Andavar Temple",
+        "hi": "वडपलनी आंडवर मंदिर",
+        "te": "వడపళని ఆండవర్ ఆలయం",
+        "ta": "வடபழனி ஆண்டவர் கோயில்"
+      },
+      "location": {
+        "en": "Vadapalani, Chennai, Tamil Nadu",
+        "hi": "वडपलनी, चेन्नई, तमिलनाडु",
+        "te": "వడపళని, చెన్నై, తమిళనాడు",
+        "ta": "வடபழனி, சென்னை, தமிழ்நாடு"
+      },
+      "description": {
+        "en": "Chennai's best-loved Murugan temple — the 'Palani of the north' — and a popular wedding venue.",
+        "hi": "चेन्नई का सबसे प्रिय मुरुगन मंदिर — 'उत्तर का पलनी' — और विवाहों का लोकप्रिय स्थल।",
+        "te": "చెన్నై ప్రజలకు అత్యంత ప్రియమైన మురుగన్ ఆలయం — 'ఉత్తర పళని' — వివాహాలకు ప్రసిద్ధ వేదిక.",
+        "ta": "சென்னையின் மிகப் பிரியமான முருகன் கோயில் — 'வட பழனி' — திருமணங்களுக்குப் புகழ்பெற்ற தலம்."
+      },
+      "history": {
+        "en": "Vadapalani, 'the northern Palani', began in the 19th century as a small thatched shrine set up by a devotee who brought a picture of Palani's Dhandayuthapani to the area. It grew steadily, was renovated in the 1920s when its Rajagopuram was built, and became one of Chennai's busiest temples, helped by the patronage of the nearby Tamil film industry. Thousands of weddings are solemnised here every year.",
+        "hi": "वडपलनी — 'उत्तरी पलनी' — 19वीं शताब्दी में एक भक्त द्वारा स्थापित छोटे फूस के मंदिर के रूप में शुरू हुआ, जो पलनी के दण्डायुधपाणि का चित्र यहाँ लाया था। मंदिर धीरे-धीरे बढ़ा, 1920 के दशक में इसका जीर्णोद्धार हुआ और राजगोपुरम बना, और पास के तमिल फ़िल्म उद्योग के संरक्षण से यह चेन्नई के सबसे व्यस्त मंदिरों में से एक बन गया। यहाँ हर वर्ष हज़ारों विवाह संपन्न होते हैं।",
+        "te": "'ఉత్తర పళని' అయిన వడపళని 19వ శతాబ్దంలో పళని దండాయుధపాణి చిత్రపటాన్ని ఇక్కడికి తెచ్చిన ఒక భక్తుడు నెలకొల్పిన చిన్న పూరి గుడిగా మొదలైంది. క్రమంగా విస్తరించి, 1920లలో పునరుద్ధరణతో రాజగోపురం నిర్మితమైంది; సమీపంలోని తమిళ సినీ పరిశ్రమ ఆదరణతో చెన్నైలోని అత్యంత రద్దీ ఆలయాలలో ఒకటిగా ఎదిగింది. ఏటా ఇక్కడ వేలాది వివాహాలు జరుగుతాయి.",
+        "ta": "'வட பழனி' எனப்படும் இக்கோயில், பழனி தண்டாயுதபாணியின் படத்தை இங்குக் கொண்டுவந்த ஒரு பக்தர் 19ஆம் நூற்றாண்டில் அமைத்த சிறிய கூரைக் கோயிலாகத் தொடங்கியது. படிப்படியாக வளர்ந்து, 1920களில் புதுப்பிக்கப்பட்டு ராஜகோபுரம் கட்டப்பட்டது; அருகிலுள்ள தமிழ்த் திரையுலகின் ஆதரவால் சென்னையின் மிகுந்த கூட்டம் கூடும் கோயில்களில் ஒன்றானது. ஆண்டுதோறும் இங்கு ஆயிரக்கணக்கான திருமணங்கள் நடைபெறுகின்றன."
+      },
+      "festivals": {
+        "en": [
+          "Skanda Sashti",
+          "Thai Poosam",
+          "Vaikasi Visakam"
+        ],
+        "hi": [
+          "स्कंद षष्ठी",
+          "थाई पूसम",
+          "वैकासी विशाकम"
+        ],
+        "te": [
+          "స్కంద షష్ఠి",
+          "తైపూసం",
+          "వైకాసి విశాఖం"
+        ],
+        "ta": [
+          "கந்த சஷ்டி",
+          "தைப்பூசம்",
+          "வைகாசி விசாகம்"
+        ]
+      }
+    },
+    {
+      "id": "sikkal",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 10.7567,
+        "lng": 79.7987
+      },
+      "wikiTitles": [
+        "Sikkal_Singaravelan_Temple"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sikkal_temple.jpg/1280px-Sikkal_temple.jpg",
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        2
+      ],
+      "airport": "Tiruchirappalli (TRZ) · 150 km",
+      "railway": "Nagapattinam (NGT) · 5 km",
+      "dressCode": "modest",
+      "website": "",
+      "tint": [
+        "#FFCC80",
+        "#8C2230"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "06:00",
+          "12:00"
+        ],
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "06:00 – 12:00"
+        },
+        {
+          "event": "break",
+          "time": "12:00 – 16:00"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "16:00 – 21:00"
+        }
+      ],
+      "name": {
+        "en": "Sikkal Singaravelan Temple",
+        "hi": "सिक्कल सिंगारवेलन मंदिर",
+        "te": "సిక్కల్ సింగారవేలన్ ఆలయం",
+        "ta": "சிக்கல் சிங்காரவேலன் கோயில்"
+      },
+      "location": {
+        "en": "Sikkal, Nagapattinam, Tamil Nadu",
+        "hi": "सिक्कल, नागपट्टिनम, तमिलनाडु",
+        "te": "సిక్కల్, నాగపట్టినం, తమిళనాడు",
+        "ta": "சிக்கல், நாகப்பட்டினம், தமிழ்நாடு"
+      },
+      "description": {
+        "en": "Where Murugan received his divine spear, the vel, from his mother Parvati before his great battle.",
+        "hi": "वह स्थान जहाँ महायुद्ध से पहले मुरुगन ने अपनी माता पार्वती से दिव्य भाला 'वेल' प्राप्त किया।",
+        "te": "మహాయుద్ధానికి ముందు మురుగన్ తల్లి పార్వతి నుంచి దివ్యాయుధం 'వేల్'ను అందుకున్న క్షేత్రం.",
+        "ta": "சூரசம்ஹாரத்திற்கு முன் முருகன் அன்னை பார்வதியிடமிருந்து வேல் வாங்கிய தலம்."
+      },
+      "history": {
+        "en": "At Sikkal, Murugan as Singaravelan, 'the handsome lord of the vel', is said to have received his spear from Parvati before setting out to fight Surapadman at Tiruchendur. During the 'Vel Vangum' ritual of Skanda Sashti, beads of sweat are said to appear on the deity's face. The complex is a Shiva temple (Navaneetheswarar) that also houses a shrine to Vishnu, and is often called the unofficial seventh abode of Murugan.",
+        "hi": "सिक्कल में मुरुगन 'सिंगारवेलन' — 'वेल धारण करने वाले सुंदर प्रभु' — के रूप में पूजे जाते हैं। कहा जाता है कि तिरुच्चेंदूर में सूरपद्मन से युद्ध के लिए निकलने से पहले उन्होंने यहीं पार्वती से भाला प्राप्त किया। स्कंद षष्ठी के 'वेल वांगुम' अनुष्ठान के समय देवता के मुख पर पसीने की बूँदें दिखने की मान्यता है। यह परिसर मूलतः शिव (नवनीतेश्वर) का मंदिर है जिसमें विष्णु का भी मंदिर है, और इसे अक्सर मुरुगन का अनौपचारिक सातवाँ धाम कहा जाता है।",
+        "te": "సిక్కల్‌లో మురుగన్ 'సింగారవేలన్' — 'వేల్ ధరించిన సుందర స్వామి' — గా పూజలందుకుంటాడు. తిరుచెందూర్‌లో సూరపద్మునితో యుద్ధానికి బయలుదేరే ముందు ఆయన ఇక్కడే పార్వతి నుంచి వేల్‌ను అందుకున్నాడని ప్రతీతి. స్కంద షష్ఠి 'వేల్ వాంగుం' క్రతువు సమయంలో స్వామి ముఖంపై చెమట బిందువులు కనిపిస్తాయని విశ్వాసం. ఈ ప్రాంగణం ప్రధానంగా నవనీతేశ్వర శివాలయం; ఇందులో విష్ణువు సన్నిధి కూడా ఉంది. దీనిని తరచుగా మురుగన్ అనధికారిక ఏడవ క్షేత్రంగా పిలుస్తారు.",
+        "ta": "சிக்கலில் முருகன் 'சிங்காரவேலன்' ஆக வழிபடப்படுகிறார். திருச்செந்தூரில் சூரபத்மனுடன் போரிடப் புறப்படும் முன் இங்கு அன்னை பார்வதியிடம் வேல் வாங்கினார் என்பது ஐதீகம். கந்த சஷ்டியின் 'வேல் வாங்கும்' நிகழ்வின்போது இறைவன் திருமுகத்தில் வியர்வைத் துளிகள் அரும்புவதாக நம்பப்படுகிறது. இவ்வளாகம் நவநீதேசுவரர் சிவன் கோயில்; இதில் திருமால் சன்னதியும் உள்ளது. இது பெரும்பாலும் முருகனின் ஏழாம் படைவீடு என அழைக்கப்படுகிறது."
+      },
+      "festivals": {
+        "en": [
+          "Skanda Sashti",
+          "Chithirai Festival"
+        ],
+        "hi": [
+          "स्कंद षष्ठी",
+          "चित्तिरै उत्सव"
+        ],
+        "te": [
+          "స్కంద షష్ఠి",
+          "చిత్తిరై ఉత్సవం"
+        ],
+        "ta": [
+          "கந்த சஷ்டி",
+          "சித்திரைத் திருவிழா"
+        ]
+      }
+    },
+    {
+      "id": "kukke-subramanya",
+      "deity": "Murugan",
+      "region": "south",
+      "coordinates": {
+        "lat": 12.66,
+        "lng": 75.61
+      },
+      "wikiTitles": [
+        "Kukke_Subramanya_Temple"
+      ],
+      "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Kukke_Subramanya_Swami.jpg/1280px-Kukke_Subramanya_Swami.jpg",
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "dravidian",
+      "bestMonths": [
+        10,
+        3
+      ],
+      "airport": "Mangaluru (IXE) · 115 km",
+      "railway": "Subrahmanya Road (SBHR) · 12 km",
+      "dressCode": "strict",
+      "website": "https://kukkesubramanya.org",
+      "tint": [
+        "#B2DFDB",
+        "#004D40"
+      ],
+      "silhouette": 0,
+      "openHours": [
+        [
+          "06:30",
+          "13:30"
+        ],
+        [
+          "15:30",
+          "20:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "morningDarshan",
+          "time": "06:30 – 13:30"
+        },
+        {
+          "event": "break",
+          "time": "13:30 – 15:30"
+        },
+        {
+          "event": "eveningDarshan",
+          "time": "15:30 – 20:00"
+        }
+      ],
+      "name": {
+        "en": "Kukke Subramanya Temple",
+        "hi": "कुक्के सुब्रह्मण्य मंदिर",
+        "te": "కుక్కే సుబ్రహ్మణ్య ఆలయం",
+        "ta": "குக்கே சுப்பிரமணியர் கோயில்"
+      },
+      "location": {
+        "en": "Subramanya, Dakshina Kannada, Karnataka",
+        "hi": "सुब्रह्मण्य, दक्षिण कन्नड़, कर्नाटक",
+        "te": "సుబ్రహ్మణ్య, దక్షిణ కన్నడ, కర్ణాటక",
+        "ta": "சுப்பிரமணியா, தட்சிண கன்னடா, கர்நாடகா"
+      },
+      "description": {
+        "en": "A forest temple in the Western Ghats where Subrahmanya is worshipped as lord of the serpents.",
+        "hi": "पश्चिमी घाट के वनों में स्थित मंदिर, जहाँ सुब्रह्मण्य नागों के स्वामी के रूप में पूजे जाते हैं।",
+        "te": "పశ్చిమ కనుమల అడవుల్లోని ఆలయం; ఇక్కడ సుబ్రహ్మణ్యుడు నాగాధిపతిగా పూజలందుకుంటాడు.",
+        "ta": "மேற்குத் தொடர்ச்சி மலைக் காட்டில், நாகங்களின் தலைவராகச் சுப்பிரமணியர் வழிபடப்படும் கோயில்."
+      },
+      "history": {
+        "en": "Kukke Subramanya stands on the Kumaradhara river at the foot of Kumara Parvatha in Karnataka's Western Ghats. Legend says the serpent king Vasuki took refuge here under Subrahmanya's protection to escape Garuda, so the deity is worshipped as lord of serpents. Devotees come from across India for Sarpa Samskara and Ashlesha Bali rites to relieve sarpa dosha. Traditionally it is the first, 'Adi', of Karnataka's three great Subrahmanya shrines, and it is among the state's wealthiest temples.",
+        "hi": "कुक्के सुब्रह्मण्य कर्नाटक के पश्चिमी घाट में कुमार पर्वत की तलहटी पर कुमारधारा नदी के तट पर स्थित है। कथा है कि गरुड़ से बचने के लिए नागराज वासुकि ने यहाँ सुब्रह्मण्य की शरण ली, इसलिए देवता नागों के स्वामी के रूप में पूजे जाते हैं। सर्प दोष के निवारण हेतु सर्प संस्कार और आश्लेषा बलि के लिए देशभर से श्रद्धालु आते हैं। परंपरा से यह कर्नाटक के तीन प्रमुख सुब्रह्मण्य मंदिरों में पहला — 'आदि' — है और राज्य के सबसे समृद्ध मंदिरों में गिना जाता है।",
+        "te": "కర్ణాటక పశ్చిమ కనుమల్లో కుమార పర్వతం పాదాల వద్ద కుమారధార నది ఒడ్డున కుక్కే సుబ్రహ్మణ్య ఆలయం ఉంది. గరుడుని బారి నుంచి తప్పించుకోవడానికి నాగరాజు వాసుకి ఇక్కడ సుబ్రహ్మణ్యుని శరణు పొందాడని పురాణం; అందుకే స్వామి నాగాధిపతిగా పూజలందుకుంటాడు. సర్ప దోష నివారణకు సర్ప సంస్కారం, ఆశ్లేష బలి పూజల కోసం దేశం నలుమూలల నుంచి భక్తులు వస్తారు. సంప్రదాయంగా ఇది కర్ణాటకలోని మూడు ప్రధాన సుబ్రహ్మణ్య క్షేత్రాలలో మొదటిది — 'ఆది' — రాష్ట్రంలోని సంపన్న ఆలయాలలో ఒకటి.",
+        "ta": "கர்நாடகாவின் மேற்குத் தொடர்ச்சி மலையில் குமார பர்வதத்தின் அடிவாரத்தில் குமாரதாரா நதிக்கரையில் குக்கே சுப்பிரமணியர் கோயில் உள்ளது. கருடனிடமிருந்து தப்ப நாகராஜன் வாசுகி இங்குச் சுப்பிரமணியரிடம் அடைக்கலம் புகுந்தான் என்பது புராணம்; எனவே இறைவன் நாகங்களின் தலைவராக வழிபடப்படுகிறார். சர்ப்ப தோஷ நிவர்த்திக்காகச் சர்ப்ப சம்ஸ்காரம், ஆஸ்லேஷா பலி பூஜைகளுக்கு நாடெங்கிலுமிருந்து பக்தர்கள் வருகின்றனர். மரபுப்படி இது கர்நாடகாவின் மூன்று பெரும் சுப்பிரமணியர் தலங்களில் முதலாவது — 'ஆதி' — மாநிலத்தின் செல்வச் செழிப்புமிக்க கோயில்களில் ஒன்று."
+      },
+      "festivals": {
+        "en": [
+          "Champa Shashti",
+          "Karthika Deepotsava"
+        ],
+        "hi": [
+          "चंपा षष्ठी",
+          "कार्तिक दीपोत्सव"
+        ],
+        "te": [
+          "చంపా షష్ఠి",
+          "కార్తీక దీపోత్సవం"
+        ],
+        "ta": [
+          "சம்பா சஷ்டி",
+          "கார்த்திகை தீபோற்சவம்"
+        ]
+      }
+    },
+    {
+      "id": "vaishno",
+      "deity": "Devi",
+      "region": "north",
+      "coordinates": {
+        "lat": 33.0308,
+        "lng": 74.949
+      },
+      "wikiTitles": [
+        "Vaishno_Devi_Temple",
+        "Vaishno_Devi"
+      ],
+      "era": {
+        "kind": "ancient"
+      },
+      "architecture": "cave",
+      "bestMonths": [
+        3,
+        10
+      ],
+      "airport": "Jammu (IXJ) · 50 km",
+      "railway": "SMVD Katra (SVDK) · 13 km",
+      "dressCode": "modest",
+      "website": "https://www.maavaishnodevi.org",
+      "tint": [
+        "#CE93D8",
+        "#4A148C"
+      ],
+      "silhouette": 2,
+      "openHours": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "schedule": [
+        {
+          "event": "allday",
+          "time": ""
+        },
+        {
+          "event": "aarti",
+          "time": "06:20 – 08:00"
+        },
+        {
+          "event": "eveningAarti",
+          "time": "18:20 – 20:00"
+        }
+      ],
+      "name": {
+        "en": "Mata Vaishno Devi",
+        "hi": "माता वैष्णो देवी",
+        "te": "మాతా వైష్ణో దేవి",
+        "ta": "மாதா வைஷ்ணோ தேவி"
+      },
+      "location": {
+        "en": "Katra, Jammu & Kashmir",
+        "hi": "कटरा, जम्मू और कश्मीर",
+        "te": "కట్రా, జమ్మూ కాశ్మీర్",
+        "ta": "கட்ரா, ஜம்மு காஷ்மீர்"
+      },
+      "description": {
+        "en": "A revered cave shrine high in the Trikuta mountains, visited by millions every year.",
+        "hi": "त्रिकूट पर्वत पर स्थित पूज्य गुफा-मंदिर, जहाँ हर वर्ष लाखों श्रद्धालु आते हैं।",
+        "te": "త్రికూట పర్వతాలపై వెలసిన, ఏటా లక్షలాది భక్తులు దర్శించే పవిత్ర గుహాలయం.",
+        "ta": "திரிகூட மலைகளில் உயரத்தில் அமைந்த, ஆண்டுதோறும் லட்சக்கணக்கானோர் தரிசிக்கும் புனிதக் குகைக் கோயில்."
+      },
+      "history": {
+        "en": "The shrine sits at about 5,200 ft in the Trikuta hills, reached by a trek of roughly 12 km from Katra. Inside the holy cave, the Goddess is worshipped as three natural rock formations, the Pindies, representing Maha Kali, Maha Lakshmi and Maha Saraswati. Since 1986 the Shri Mata Vaishno Devi Shrine Board has managed the yatra, adding helicopter services and a battery-car route to Bhawan.",
+        "hi": "यह धाम त्रिकूट पर्वत पर लगभग 5,200 फ़ीट की ऊँचाई पर है, जहाँ कटरा से लगभग 12 किमी की चढ़ाई कर पहुँचा जाता है। पवित्र गुफा में माता तीन प्राकृतिक पिंडियों के रूप में पूजी जाती हैं, जो महाकाली, महालक्ष्मी और महासरस्वती का प्रतीक हैं। 1986 से श्री माता वैष्णो देवी श्राइन बोर्ड यात्रा का प्रबंधन करता है और हेलीकॉप्टर सेवा तथा भवन तक बैटरी-कार मार्ग जैसी सुविधाएँ जोड़ी गई हैं।",
+        "te": "ఈ క్షేత్రం త్రికూట పర్వతాలపై సుమారు 5,200 అడుగుల ఎత్తులో ఉంది; కట్రా నుంచి దాదాపు 12 కి.మీ. నడక ద్వారా చేరుకోవచ్చు. పవిత్ర గుహలో అమ్మవారు మహాకాళి, మహాలక్ష్మి, మహాసరస్వతులకు ప్రతీకలైన మూడు సహజ శిలా రూపాలు — పిండీలుగా పూజలందుకుంటారు. 1986 నుంచి శ్రీ మాతా వైష్ణో దేవి శ్రైన్ బోర్డ్ యాత్రను నిర్వహిస్తూ, హెలికాప్టర్ సేవలు మరియు భవన్ వరకు బ్యాటరీ కార్ మార్గం వంటి సౌకర్యాలు కల్పించింది.",
+        "ta": "இத்தலம் திரிகூட மலையில் சுமார் 5,200 அடி உயரத்தில் உள்ளது; கட்ராவிலிருந்து ஏறத்தாழ 12 கி.மீ. நடைப்பயணம் மூலம் அடையலாம். புனிதக் குகையில் அன்னை, மகாகாளி, மகாலட்சுமி, மகாசரஸ்வதியைக் குறிக்கும் மூன்று இயற்கைப் பாறை வடிவங்களான 'பிண்டிகள்' ஆக வழிபடப்படுகிறார். 1986 முதல் ஸ்ரீ மாதா வைஷ்ணோ தேவி ஆலய வாரியம் யாத்திரையை நிர்வகித்து, ஹெலிகாப்டர் சேவை, பவன் வரை பேட்டரி கார் பாதை போன்ற வசதிகளைச் சேர்த்துள்ளது."
+      },
+      "festivals": {
+        "en": [
+          "Chaitra & Sharad Navratri"
+        ],
+        "hi": [
+          "चैत्र एवं शारदीय नवरात्रि"
+        ],
+        "te": [
+          "చైత్ర & శరన్నవరాత్రులు"
+        ],
+        "ta": [
+          "சைத்ர & சாரதா நவராத்திரி"
+        ]
+      }
+    }
+  ],
+  "temple_groups": [
+    {
+      "id": "jyotirlinga",
+      "wikiTitles": [
+        "Jyotirlinga"
+      ],
+      "total": 12,
+      "members": [
+        "kashi",
+        "somnath"
+      ],
+      "tint": [
+        "#F3D98B",
+        "#B9792A"
+      ],
+      "name": {
+        "en": "12 Jyotirlingas",
+        "hi": "12 ज्योतिर्लिंग",
+        "te": "12 జ్యోతిర్లింగాలు",
+        "ta": "12 ஜோதிர்லிங்கங்கள்"
+      }
+    },
+    {
+      "id": "divya",
+      "wikiTitles": [
+        "Divya_Desam"
+      ],
+      "total": 108,
+      "members": [
+        "tirupati",
+        "jagannath"
+      ],
+      "tint": [
+        "#F9C46B",
+        "#D9631E"
+      ],
+      "name": {
+        "en": "108 Divya Desams",
+        "hi": "108 दिव्य देशम",
+        "te": "108 దివ్య దేశాలు",
+        "ta": "108 திவ்ய தேசங்கள்"
+      }
+    },
+    {
+      "id": "chardham",
+      "wikiTitles": [
+        "Char_Dham"
+      ],
+      "total": 4,
+      "members": [
+        "jagannath"
+      ],
+      "tint": [
+        "#9FC5E8",
+        "#3D6E9C"
+      ],
+      "name": {
+        "en": "Char Dham",
+        "hi": "चार धाम",
+        "te": "చార్ ధామ్",
+        "ta": "சார் தாம்"
+      }
+    },
+    {
+      "id": "arupadai",
+      "wikiTitles": [
+        "Arupadaiveedu"
+      ],
+      "total": 6,
+      "members": [
+        "thiruparankundram",
+        "tiruchendur",
+        "palani",
+        "swamimalai",
+        "tiruttani",
+        "pazhamudircholai"
+      ],
+      "tint": [
+        "#F5993F",
+        "#8C2230"
+      ],
+      "name": {
+        "en": "Arupadai Veedu",
+        "hi": "अरुपदै वीडु",
+        "te": "ఆరుపడై వీడు",
+        "ta": "அறுபடை வீடுகள்"
+      }
+    },
+    {
+      "id": "chola",
+      "wikiTitles": [
+        "Great_Living_Chola_Temples"
+      ],
+      "total": 3,
+      "members": [
+        "brihadeeswarar"
+      ],
+      "tint": [
+        "#E8C463",
+        "#94691B"
+      ],
+      "name": {
+        "en": "Great Living Chola Temples",
+        "hi": "महान जीवंत चोल मंदिर",
+        "te": "గొప్ప చోళ ఆలయాలు",
+        "ta": "சோழர் பெருங்கோயில்கள்"
+      }
+    },
+    {
+      "id": "shakti",
+      "wikiTitles": [
+        "Shakti_Peetha"
+      ],
+      "total": 51,
+      "members": [],
+      "tint": [
+        "#F7A8B8",
+        "#8C2230"
+      ],
+      "name": {
+        "en": "Shakti Peethas",
+        "hi": "शक्तिपीठ",
+        "te": "శక్తి పీఠాలు",
+        "ta": "சக்தி பீடங்கள்"
+      }
+    },
+    {
+      "id": "panchabhoota",
+      "wikiTitles": [
+        "Pancha_Bhoota_Stalam"
+      ],
+      "total": 5,
+      "members": [],
+      "tint": [
+        "#C8E6C9",
+        "#2E7D4F"
+      ],
+      "name": {
+        "en": "Pancha Bhoota Sthalams",
+        "hi": "पंचभूत स्थल",
+        "te": "పంచభూత స్థలాలు",
+        "ta": "பஞ்சபூதத் தலங்கள்"
+      }
+    },
+    {
+      "id": "pancharama",
+      "wikiTitles": [
+        "Amararama"
+      ],
+      "total": 5,
+      "members": [],
+      "tint": [
+        "#FCD3A5",
+        "#B44A16"
+      ],
+      "name": {
+        "en": "Pancharama Kshetras",
+        "hi": "पंचाराम क्षेत्र",
+        "te": "పంచారామ క్షేత్రాలు",
+        "ta": "பஞ்சாராம க்ஷேத்திரங்கள்"
+      }
+    },
+    {
+      "id": "panchkedar",
+      "wikiTitles": [
+        "Panch_Kedar"
+      ],
+      "total": 5,
+      "members": [],
+      "tint": [
+        "#B3D4F0",
+        "#35597A"
+      ],
+      "name": {
+        "en": "Panch Kedar",
+        "hi": "पंच केदार",
+        "te": "పంచ కేదారాలు",
+        "ta": "பஞ்ச கேதாரங்கள்"
+      }
+    },
+    {
+      "id": "ashtavinayak",
+      "wikiTitles": [
+        "Ashtavinayaka"
+      ],
+      "total": 8,
+      "members": [],
+      "tint": [
+        "#FFB6C8",
+        "#A83A44"
+      ],
+      "name": {
+        "en": "Ashtavinayak",
+        "hi": "अष्टविनायक",
+        "te": "అష్టవినాయక",
+        "ta": "அஷ்டவிநாயகர்"
+      }
+    }
+  ],
+  "festivals": [
+    {
+      "date": "2026-01-14",
+      "templeId": "tirupati",
+      "name": {
+        "en": "Makara Sankranti",
+        "hi": "मकर संक्रांति",
+        "te": "మకర సంక్రాంతి",
+        "ta": "மகர சங்கராந்தி"
+      },
+      "place": {
+        "en": "Sabarimala Makaravilakku • Pongal celebrations",
+        "hi": "सबरीमला मकरविलक्कु • पोंगल उत्सव",
+        "te": "శబరిమల మకరజ్యోతి • సంక్రాంతి సంబరాలు",
+        "ta": "சபரிமலை மகரவிளக்கு • பொங்கல் கொண்டாட்டம்"
+      }
+    },
+    {
+      "date": "2026-02-15",
+      "templeId": "kashi",
+      "name": {
+        "en": "Maha Shivaratri",
+        "hi": "महाशिवरात्रि",
+        "te": "మహా శివరాత్రి",
+        "ta": "மகா சிவராத்திரி"
+      },
+      "place": {
+        "en": "Night-long vigil at all 12 Jyotirlingas",
+        "hi": "सभी 12 ज्योतिर्लिंगों पर रात्रि जागरण",
+        "te": "12 జ్యోతిర్లింగాలలో రాత్రంతా జాగరణ",
+        "ta": "12 ஜோதிர்லிங்கங்களிலும் இரவு முழுவதும் விழிப்பு"
+      }
+    },
+    {
+      "date": "2026-07-16",
+      "templeId": "jagannath",
+      "name": {
+        "en": "Rath Yatra",
+        "hi": "रथ यात्रा",
+        "te": "రథయాత్ర",
+        "ta": "ரத யாத்திரை"
+      },
+      "place": {
+        "en": "Lord Jagannath's chariot festival, Puri",
+        "hi": "पुरी में भगवान जगन्नाथ की रथ यात्रा",
+        "te": "పూరీలో జగన్నాథుని రథోత్సవం",
+        "ta": "பூரியில் ஜகந்நாதரின் தேர்த் திருவிழா"
+      }
+    },
+    {
+      "date": "2026-09-14",
+      "templeId": "siddhivinayak",
+      "name": {
+        "en": "Ganesh Chaturthi",
+        "hi": "गणेश चतुर्थी",
+        "te": "వినాయక చవితి",
+        "ta": "விநாயகர் சதுர்த்தி"
+      },
+      "place": {
+        "en": "10-day festival • Siddhivinayak & Ashtavinayak",
+        "hi": "10 दिवसीय उत्सव • सिद्धिविनायक व अष्टविनायक",
+        "te": "10 రోజుల ఉత్సవం • సిద్ధివినాయక & అష్టవినాయక",
+        "ta": "10 நாள் திருவிழா • சித்திவிநாயகர் & அஷ்டவிநாயகர்"
+      }
+    }
+  ]
+}

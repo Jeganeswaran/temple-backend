@@ -1,0 +1,13 @@
+# Verified together on Python 3.12–3.14 (developed on 3.14.11), December 2026.
+Django==6.1.4
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-filter==26.2
+drf-spectacular==0.30.0
+django-cors-headers==4.9.0
+django-environ==0.14.0
+psycopg[binary]==3.3.10
+argon2-cffi==25.1.0
+elasticsearch==9.6.2        # client major must match the server major (9.x)
+pillow==13.0.0
+whitenoise==6.12.0

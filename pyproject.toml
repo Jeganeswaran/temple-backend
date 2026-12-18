@@ -1,0 +1,32 @@
+[project]
+name = "ourtemples-backend"
+version = "1.0.0"
+description = "Django REST Framework backend for the OurTemples sacred-heritage directory."
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+extend-exclude = ["**/migrations/*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "DJ", "S", "SIM", "RUF"]
+ignore = [
+    "RUF012",  # mutable class attributes are idiomatic in Django/DRF (Meta.fields, permission_classes)
+    "S101",    # assert is fine in tests
+    "RUF001",  # en dashes are intentional in display strings (time ranges)
+    "E501",    # long lines are left to the formatter
+]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["S105", "S106"]  # test passwords
+
+[tool.ruff.lint.isort]
+known-first-party = ["apps", "config"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings.test"
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
+markers = ["elasticsearch: needs a running Elasticsearch (ELASTICSEARCH_URL)"]
+filterwarnings = ["error::RuntimeWarning"]
